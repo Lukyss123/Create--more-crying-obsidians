@@ -1,0 +1,15 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "wind_chamber_glass",
+        "1": "shaft_hole",
+        "2": "wind_chamber_side",
+        "3": "andesite_casing",
+        "4": "wind_chamber_vent_empty",
+        "missing": ""
+      }
+    }
+  }
+}

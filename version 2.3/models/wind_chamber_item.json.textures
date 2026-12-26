@@ -1,0 +1,17 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "wind_chamber_glass",
+        "1": "net",
+        "2": "wind_chamber_side",
+        "3": "minecraft:amethyst_block",
+        "4": "wind_chamber_vent_empty",
+        "6": "noozle_wind_chamber_rim",
+        "7": "shaft_hole",
+        "missing": ""
+      }
+    }
+  }
+}

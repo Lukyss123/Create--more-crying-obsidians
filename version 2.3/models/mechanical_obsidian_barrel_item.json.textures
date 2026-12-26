@@ -1,0 +1,15 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "1": "mechanical_obsidian_barrel_side",
+        "2": "mechanical_obsidian_barrel_top",
+        "3": "mechanical_obsidian_barrel_bottom",
+        "4": "cogwheel_axis_create",
+        "5": "cogwheel_create",
+        "missing": "mechanical_obsidian_barrel_bottom"
+      }
+    }
+  }
+}

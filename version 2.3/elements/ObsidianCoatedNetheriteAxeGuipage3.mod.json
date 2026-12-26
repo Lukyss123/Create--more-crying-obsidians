@@ -1,0 +1,297 @@
+{
+  "_fv": 89,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 176,
+    "height": 166,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "button",
+        "data": {
+          "name": "button_back",
+          "text": "Back",
+          "isUndecorated": false,
+          "onClick": "ObsidianCoatedNetheriteToolsPage3open",
+          "width": 45,
+          "height": 20,
+          "x": 191,
+          "y": 175,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_other",
+          "text": {
+            "fixedValue": "Obsidian Coated Netherite Axe"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 137,
+          "y": 43,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "obsidian_coate_netherite_axe_inv.png",
+          "use1Xscale": false,
+          "x": 195,
+          "y": 57,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_obsidian_coated_netherite",
+          "text": {
+            "fixedValue": "Obsidian Coated Netherite Axe"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 94,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_ingot_is_used_for_making",
+          "text": {
+            "fixedValue": "is slightly better than "
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 102,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_obsidian_coated_netherite_ingot",
+          "text": {
+            "fixedValue": "Obsidian Coated Netherite Axe"
+          },
+          "width": 36,
+          "height": 36,
+          "x": 195,
+          "y": 57,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_on_lava_work_in_all_8_direction",
+          "text": {
+            "fixedValue": "Netherite Axe. Every hit with"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 110,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_works_in_all_8_directions",
+          "text": {
+            "fixedValue": "this axe consumes 1 "
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 118,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_when_rightclick_on_a_block",
+          "text": {
+            "fixedValue": "colorful obsidian dust. "
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 126,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_obsidian",
+          "text": {
+            "fixedValue": "Every 5th hit charges a splash"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 134,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_colorful_obsidian_dust",
+          "text": {
+            "fixedValue": "damage ability that weakens "
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 142,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_colorful_obsidian_dusts",
+          "text": {
+            "fixedValue": "↪ Colorful Obsidian Dusts"
+          },
+          "width": 111,
+          "height": 8,
+          "x": 135,
+          "y": 126,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_empty_button",
+          "image": "empty_button.png",
+          "hoveredImage": "",
+          "onClick": "ColorfulObsidianDustsPage3open",
+          "x": 135,
+          "y": 126,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_empty_button1",
+          "image": "empty_button.png",
+          "hoveredImage": "",
+          "onClick": "ColorfulObsidianDustsPage3open",
+          "x": 204,
+          "y": 126,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_empty_button2",
+          "image": "empty_button.png",
+          "hoveredImage": "",
+          "onClick": "ColorfulObsidianDustsPage3open",
+          "x": 170,
+          "y": 126,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_hit_deals_the_most_damage_and_su",
+          "text": {
+            "fixedValue": "with each hit. Every 3rd ability "
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 150,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_subsequent_hits_deal_slightly",
+          "text": {
+            "fixedValue": "hit stuns the mob, causing it to "
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 158,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_causing_it_to_take_extra_damage",
+          "text": {
+            "fixedValue": "take extra damage."
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 166,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

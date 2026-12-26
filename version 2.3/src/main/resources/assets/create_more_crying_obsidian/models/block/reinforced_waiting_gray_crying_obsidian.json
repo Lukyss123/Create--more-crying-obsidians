@@ -1,0 +1,12 @@
+{
+  "parent": "create_more_crying_obsidian:custom/reinforced_grey_obsidian_block",
+  "textures": {
+    "all": "create_more_crying_obsidian:block/reinforced_gray_wait_to_activate",
+    "particle": "create_more_crying_obsidian:block/reinforced_gray_wait_to_activate",
+    "3": "create_more_crying_obsidian:block/reinforced_gray_wait_to_activate",
+    "4": "create_more_crying_obsidian:block/grey_reinforcd_obsidian_bottom",
+    "5": "create_more_crying_obsidian:block/gray_crying_obsidian",
+    "missing": "create_more_crying_obsidian:block/"
+  },
+  "render_type": "solid"
+}

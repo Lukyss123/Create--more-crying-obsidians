@@ -1,0 +1,66 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="GNU General Public License version 3 (GPLv3)"
+
+[[mods]]
+modId="create_more_crying_obsidian"
+version="2.3"
+displayName="create: more crying obsidian"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/create-more-crying-obsidians"
+logoFile="logo.png"
+credits="Created using mod maker MCreator - https://mcreator.net/about"
+authors="Lukyss123"
+description="Adds crafting recipe for crying obsidian and brand-new variants of crying obsidian"
+
+# Start of user code block mod configuration
+# End of user code block mod configuration
+
+
+# Start of user code block custom mixins
+[[mixins]]
+config = "create_more_crying_obsidian.mixins.json"
+# End of user code block custom mixins
+
+[[dependencies.create_more_crying_obsidian]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.232,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.create_more_crying_obsidian]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.create_more_crying_obsidian]]
+modId="create"
+type="required"
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.create_more_crying_obsidian]]
+modId="curios_api"
+type="optional"
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.create_more_crying_obsidian]]
+modId="create"
+type="optional"
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.create_more_crying_obsidian]]
+modId="jei"
+type="optional"
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"
+
+
+# Start of user code block dependencies configuration
+# End of user code block dependencies configuration

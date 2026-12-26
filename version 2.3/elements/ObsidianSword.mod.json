@@ -1,0 +1,40 @@
+{
+  "_fv": 89,
+  "_type": "tool",
+  "definition": {
+    "toolType": "Sword",
+    "renderType": 0,
+    "blockingRenderType": 0,
+    "texture": "obsidian_coated_netherite_sword",
+    "customModelName": "Normal",
+    "blockingModelName": "Normal blocking",
+    "guiTexture": "",
+    "name": "Obsidian Coated Netherite Sword",
+    "rarity": "UNCOMMON",
+    "specialInformation": {
+      "fixedValue": []
+    },
+    "creativeTabs": [
+      "CUSTOM:Cryingobsidiantab"
+    ],
+    "efficiency": 1.0,
+    "attackSpeed": 1.6,
+    "enchantability": 15,
+    "damageVsEntity": 9.0,
+    "usageCount": 2532,
+    "glowCondition": {
+      "fixedValue": false
+    },
+    "repairItems": [
+      "CUSTOM:ObsidianCoatedNetherite"
+    ],
+    "immuneToFire": true,
+    "blockDropsTier": "NETHERITE",
+    "blocksAffected": [],
+    "attributeModifiers": [],
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "onEntityHitWith": "ObsidianSwordLivingEntityIsHitWithTool",
+    "onItemInUseTick": "ObsidianSwordToolInHandTick2"
+  }
+}

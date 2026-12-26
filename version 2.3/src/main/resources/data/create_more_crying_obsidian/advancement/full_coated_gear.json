@@ -1,0 +1,107 @@
+{
+  "display": {
+    "icon": {
+      "id": "create_more_crying_obsidian:obsidiancoatednetheritepickaxe"
+    },
+    "title": {
+      "translate": "advancements.full_coated_gear.title"
+    },
+    "description": {
+      "translate": "advancements.full_coated_gear.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "full_coated_gear_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "create_more_crying_obsidian:obsidian_boots_boots",
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    },
+    "full_coated_gear_3": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "create_more_crying_obsidian:obsidian_sword",
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    },
+    "full_coated_gear_5": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "create_more_crying_obsidian:obsidian_coated_netherite_hoe",
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    },
+    "full_coated_gear_7": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "create_more_crying_obsidian:obsidian_coated_netherite_shovel",
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    },
+    "full_coated_gear_9": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "create_more_crying_obsidian:obsidiancoatednetheritepickaxe",
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    },
+    "full_coated_gear_11": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "create_more_crying_obsidian:obsidian_coated_netherite_axe",
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 50
+  },
+  "parent": "create_more_crying_obsidian:better_than_netherite"
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "create_more_crying_obsidian:custom/wind_chamber_shaft",
+  "textures": {
+    "all": "create_more_crying_obsidian:block/cogwheel_axis_create",
+    "particle": "create_more_crying_obsidian:block/cogwheel_axis_create",
+    "1": "create_more_crying_obsidian:block/axis_top",
+    "5": "create_more_crying_obsidian:block/cogwheel_axis_create"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "create_more_crying_obsidian:custom/mechanical_obsidian_barrel_item",
+  "textures": {
+    "all": "create_more_crying_obsidian:item/mechanical_obsidian_barrel_side",
+    "particle": "create_more_crying_obsidian:block/mechanical_obsidian_barrel_side",
+    "1": "create_more_crying_obsidian:block/mechanical_obsidian_barrel_side",
+    "2": "create_more_crying_obsidian:block/mechanical_obsidian_barrel_top",
+    "3": "create_more_crying_obsidian:block/mechanical_obsidian_barrel_bottom",
+    "4": "create_more_crying_obsidian:block/cogwheel_axis_create",
+    "5": "create_more_crying_obsidian:block/cogwheel_create",
+    "missing": "create_more_crying_obsidian:block/"
+  },
+  "display": {
+    "thirdperson": {
+      "rotation": [
+        10,
+        -45,
+        170
+      ],
+      "translation": [
+        0,
+        1.5,
+        -2.75
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ]
+    }
+  }
+}

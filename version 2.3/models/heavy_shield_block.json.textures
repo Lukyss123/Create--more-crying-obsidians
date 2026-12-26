@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "shield_shield_base_nopattern_512x512_6"
+      }
+    }
+  }
+}

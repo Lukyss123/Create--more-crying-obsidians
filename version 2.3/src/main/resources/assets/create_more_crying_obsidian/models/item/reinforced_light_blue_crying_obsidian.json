@@ -1,0 +1,32 @@
+{
+  "parent": "create_more_crying_obsidian:custom/reinforced_light_blue_obsidian_model_inv",
+  "textures": {
+    "all": "create_more_crying_obsidian:item/reinforced_light_blue_crying_obsidian",
+    "particle": "create_more_crying_obsidian:block/reinforced_light_blue_crying_obsidian",
+    "1": "create_more_crying_obsidian:block/cogwheel_reinforced_fin",
+    "2": "create_more_crying_obsidian:block/cogwheel_axis_reinforced",
+    "3": "create_more_crying_obsidian:block/reinforced_light_blue_crying_obsidian",
+    "4": "create_more_crying_obsidian:block/light_blue_reinforcd_obsidian_bottom",
+    "5": "create_more_crying_obsidian:block/light_blue_crying_obsidian",
+    "missing": "create_more_crying_obsidian:block/"
+  },
+  "display": {
+    "thirdperson": {
+      "rotation": [
+        10,
+        -45,
+        170
+      ],
+      "translation": [
+        0,
+        1.5,
+        -2.75
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ]
+    }
+  }
+}

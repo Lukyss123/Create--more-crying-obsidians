@@ -1,0 +1,393 @@
+{
+  "_fv": 89,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 176,
+    "height": 166,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "textfield",
+        "data": {
+          "placeholder": "",
+          "name": "ReinforcedChoose",
+          "width": 120,
+          "height": 20,
+          "x": 152,
+          "y": 71,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_reinforced_obsidians_calculator",
+          "text": {
+            "fixedValue": "Reinforced Obsidians Calculator"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 47,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_choose_color",
+          "text": {
+            "fixedValue": "choose color:"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 179,
+          "y": 62,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_back",
+          "text": "Back",
+          "isUndecorated": false,
+          "onClick": "BackButon1Page",
+          "width": 45,
+          "height": 20,
+          "x": 191,
+          "y": 175,
+          "locked": false
+        }
+      },
+      {
+        "type": "slider",
+        "data": {
+          "name": "ReinforcedRPM",
+          "min": 1.0,
+          "max": 256.0,
+          "value": 128.0,
+          "step": 1.0,
+          "prefix": "",
+          "suffix": "",
+          "width": 50,
+          "height": 20,
+          "x": 223,
+          "y": 94,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_choose_rpm",
+          "text": {
+            "fixedValue": "Choose RPM:"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 156,
+          "y": 101,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_you_can_use_arrows",
+          "text": {
+            "fixedValue": "You can use arrows"
+          },
+          "width": 61,
+          "height": 11,
+          "x": 154,
+          "y": 99,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_effect",
+          "text": {
+            "fixedValue": "",
+            "name": "EffektGui"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 135,
+          "y": 146,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_cooldown",
+          "text": {
+            "fixedValue": "Cooldown: "
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 135,
+          "y": 126,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_empty",
+          "text": {
+            "fixedValue": "",
+            "name": "TargetLimitDurationGui"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 135,
+          "y": 136,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_effect_strength",
+          "text": {
+            "fixedValue": "",
+            "name": "EffectStrengthGui"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 135,
+          "y": 156,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_effect_duration",
+          "text": {
+            "fixedValue": "",
+            "name": "EffectDurationGui"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 135,
+          "y": 166,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_su_requirements",
+          "text": {
+            "fixedValue": "SU requirements:"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 135,
+          "y": 116,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_reinforced_cooldown_gui",
+          "text": {
+            "fixedValue": "",
+            "name": "ReinforcedCooldownGui"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 185,
+          "y": 126,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_su_requirments_gui",
+          "text": {
+            "fixedValue": "",
+            "name": "SuRequirmentsGui"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 222,
+          "y": 116,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_proc_reinforced_calculator_while",
+          "text": {
+            "fixedValue": "",
+            "name": "ReinforcedCalculatorWhileThisGUIIsOpenTick"
+          },
+          "width": 122,
+          "height": 22,
+          "x": 151,
+          "y": 70,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_pink",
+          "text": {
+            "fixedValue": "Rapidly heal entities"
+          },
+          "displayCondition": "EffectPinkTooltipGui",
+          "width": 30,
+          "height": 9,
+          "x": 258,
+          "y": 146,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_yellow",
+          "text": {
+            "fixedValue": "Glowing for all nearby entities of the same type ..."
+          },
+          "displayCondition": "EffectYellowTooltipGui",
+          "width": 57,
+          "height": 6,
+          "x": 226,
+          "y": 145,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_deals_5_damage_to_the_entity_tha",
+          "text": {
+            "fixedValue": "Deals 5 damage to the entity that activated it and 3 damage to ..."
+          },
+          "displayCondition": "EffectBrown2TooltipGui",
+          "width": 27,
+          "height": 5,
+          "x": 263,
+          "y": 145,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_all_entities_in_a_3x3_area_eve",
+          "text": {
+            "fixedValue": "... all entities in a 3x3 area. (Every 30 activations)"
+          },
+          "displayCondition": "EffectBrown2TooltipGui",
+          "width": 27,
+          "height": 6,
+          "x": 263,
+          "y": 150,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_empty",
+          "text": {
+            "fixedValue": "... in a radius of 7x7 (half duration)"
+          },
+          "displayCondition": "EffectYellowTooltip2SlowGui",
+          "width": 57,
+          "height": 5,
+          "x": 226,
+          "y": 151,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_empty1",
+          "text": {
+            "fixedValue": "... in a radius of 21x21 (half duration)"
+          },
+          "displayCondition": "EffectYellowTooltip2FastGui",
+          "width": 57,
+          "height": 5,
+          "x": 226,
+          "y": 151,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_empty2",
+          "text": {
+            "fixedValue": "Wither I in 3x3 radius  (half duration)"
+          },
+          "displayCondition": "EffectBrown1TooltipGui",
+          "width": 31,
+          "height": 10,
+          "x": 222,
+          "y": 146,
+          "locked": false
+        }
+      }
+    ],
+    "onTick": "ReinforcedCalculatorWhileThisGUIIsOpenTick",
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

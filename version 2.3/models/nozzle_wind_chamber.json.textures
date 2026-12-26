@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "1": "net",
+        "2": "noozle_wind_chamber_rim",
+        "missing": ""
+      }
+    }
+  }
+}

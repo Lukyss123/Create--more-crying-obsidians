@@ -1,0 +1,12 @@
+{
+  "parent": "create_more_crying_obsidian:custom/mechanical_obsidian_barrel_block",
+  "textures": {
+    "all": "create_more_crying_obsidian:block/mechanical_obsidian_barrel_side",
+    "particle": "create_more_crying_obsidian:block/mechanical_obsidian_barrel_side",
+    "0": "create_more_crying_obsidian:block/mechanical_obsidian_barrel_side",
+    "2": "create_more_crying_obsidian:block/mechanical_obsidian_barrel_top",
+    "3": "create_more_crying_obsidian:block/mechanical_obsidian_barrel_bottom",
+    "missing": "create_more_crying_obsidian:block/mechanical_obsidian_barrel_bottom"
+  },
+  "render_type": "solid"
+}

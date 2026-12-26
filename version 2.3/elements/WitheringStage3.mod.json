@@ -1,0 +1,66 @@
+{
+  "_fv": 89,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "Withering",
+    "icon": "withering_stage_3",
+    "color": {
+      "value": -12639189,
+      "falpha": 0.0
+    },
+    "onAddedSound": "",
+    "isInstant": false,
+    "mobEffectCategory": "HARMFUL",
+    "renderStatusInInventory": true,
+    "renderStatusInHUD": true,
+    "isCuredbyHoney": false,
+    "modifiers": [
+      {
+        "attribute": "STEP_HEIGHT",
+        "amount": 0.75,
+        "operation": "ADD_MULTIPLIED_TOTAL"
+      },
+      {
+        "attribute": "JUMP_STRENGTH",
+        "amount": -1.0,
+        "operation": "ADD_MULTIPLIED_TOTAL"
+      },
+      {
+        "attribute": "MOVEMENT_SPEED",
+        "amount": -0.4,
+        "operation": "ADD_MULTIPLIED_TOTAL"
+      },
+      {
+        "attribute": "MINING_EFFICIENCY",
+        "amount": -0.6,
+        "operation": "ADD_MULTIPLIED_TOTAL"
+      },
+      {
+        "attribute": "SUBMERGED_MINING_SPEED",
+        "amount": -0.3,
+        "operation": "ADD_MULTIPLIED_TOTAL"
+      },
+      {
+        "attribute": "SWIM_SPEED",
+        "amount": -0.35,
+        "operation": "ADD_MULTIPLIED_TOTAL"
+      },
+      {
+        "attribute": "BLOCK_REACH",
+        "amount": -0.3,
+        "operation": "ADD_MULTIPLIED_TOTAL"
+      },
+      {
+        "attribute": "ENTITY_REACH",
+        "amount": -0.4,
+        "operation": "ADD_MULTIPLIED_TOTAL"
+      },
+      {
+        "attribute": "MAX_HEALTH",
+        "amount": -0.5,
+        "operation": "ADD_MULTIPLIED_TOTAL"
+      }
+    ],
+    "onExpired": "WitheringStage3EffectExpires"
+  }
+}

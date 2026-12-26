@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "create_more_crying_obsidian:block/mix_crying_obsidian_pos3",
+    "up": "create_more_crying_obsidian:block/mix_crying_obsidian_pos3",
+    "north": "create_more_crying_obsidian:block/mix_crying_obsidian",
+    "east": "create_more_crying_obsidian:block/mix_crying_obsidian_pos3",
+    "south": "create_more_crying_obsidian:block/mix_crying_obsidian",
+    "west": "create_more_crying_obsidian:block/mix_crying_obsidian_pos3",
+    "particle": "create_more_crying_obsidian:block/mix_crying_obsidian_pos3"
+  },
+  "render_type": "solid"
+}

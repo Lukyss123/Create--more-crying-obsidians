@@ -1,0 +1,12 @@
+{
+  "parent": "create_more_crying_obsidian:custom/reinforced_magenta_obsidian_block",
+  "textures": {
+    "all": "create_more_crying_obsidian:block/reinforced_magenta_crying_obsidian",
+    "particle": "create_more_crying_obsidian:block/reinforced_magenta_crying_obsidian",
+    "3": "create_more_crying_obsidian:block/reinforced_magenta_crying_obsidian",
+    "4": "create_more_crying_obsidian:block/magenta_reinforcd_obsidian_bottom",
+    "5": "create_more_crying_obsidian:block/magenta_crying_obsidian",
+    "missing": "create_more_crying_obsidian:block/"
+  },
+  "render_type": "solid"
+}

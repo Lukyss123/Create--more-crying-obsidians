@@ -1,0 +1,13 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "mechanical_obsidian_barrel_side",
+        "2": "mechanical_obsidian_barrel_bottom",
+        "3": "mechanical_obsidian_barrel_top",
+        "missing": ""
+      }
+    }
+  }
+}

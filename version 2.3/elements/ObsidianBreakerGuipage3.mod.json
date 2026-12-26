@@ -1,0 +1,310 @@
+{
+  "_fv": 89,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 176,
+    "height": 166,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "button",
+        "data": {
+          "name": "button_back",
+          "text": "Back",
+          "isUndecorated": false,
+          "onClick": "OtherBackPage2",
+          "width": 45,
+          "height": 20,
+          "x": 191,
+          "y": 175,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_other",
+          "text": {
+            "fixedValue": "Obsidian Breaker"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 173,
+          "y": 42,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "obsidian_breaker_inv.png",
+          "use1Xscale": false,
+          "x": 195,
+          "y": 57,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_obsidian_coated_netherite",
+          "text": {
+            "fixedValue": "Obsidian Breaker can mine "
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 96,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_ingot_is_used_for_making",
+          "text": {
+            "fixedValue": "the same blocks as a Diamond "
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 104,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_obsidian_coated_netherite_ingot",
+          "text": {
+            "fixedValue": "Obsidian Breaker"
+          },
+          "width": 36,
+          "height": 36,
+          "x": 195,
+          "y": 57,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_on_lava_work_in_all_8_direction",
+          "text": {
+            "fixedValue": "Pickaxe, but its mining speed "
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 112,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_works_in_all_8_directions",
+          "text": {
+            "fixedValue": "is between Iron and Diamond"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 120,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_when_rightclick_on_a_block",
+          "text": {
+            "fixedValue": "Right-Clicking any form of"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 132,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_obsidian",
+          "text": {
+            "fixedValue": "Crying Obsidian will turn it"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 140,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_transform_it_into_cracked_obsidi",
+          "text": {
+            "fixedValue": "into Cracked Obsidian "
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 148,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_in_case_of_reinforced_obsidians",
+          "text": {
+            "fixedValue": "(Reinforced Obsidians also drop"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 156,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_drop_netherite_ingot",
+          "text": {
+            "fixedValue": "netherite ingot with 50% chance) "
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 164,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_cracked_obsidian",
+          "text": {
+            "fixedValue": "↪ Cracked Obsidian"
+          },
+          "width": 82,
+          "height": 8,
+          "x": 161,
+          "y": 150,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_empty_button5",
+          "image": "empty_button.png",
+          "hoveredImage": "",
+          "onClick": "CrackedObsidianPage3open",
+          "x": 161,
+          "y": 150,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_empty_button6",
+          "image": "empty_button.png",
+          "hoveredImage": "",
+          "onClick": "CrackedObsidianPage3open",
+          "x": 193,
+          "y": 150,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_10_chance_for_decorative_reinfo",
+          "text": {
+            "fixedValue": "10% chance for Decorative Reinforced Obsidians"
+          },
+          "width": 64,
+          "height": 9,
+          "x": 232,
+          "y": 164,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_if_more_obsidian_is_crafted_from",
+          "text": {
+            "fixedValue": "If more obsidian is crafted from one piece of Netherite ..."
+          },
+          "width": 98,
+          "height": 4,
+          "x": 134,
+          "y": 166,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_the_chance_decreases",
+          "text": {
+            "fixedValue": "... the chance decreases."
+          },
+          "width": 98,
+          "height": 3,
+          "x": 134,
+          "y": 170,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

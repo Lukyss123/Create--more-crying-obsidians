@@ -1,0 +1,13 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "3": "reinforced_obsidian_activated",
+        "4": "reinforcd_obsidian_bottom",
+        "5": "minecraft:obsidian",
+        "missing": ""
+      }
+    }
+  }
+}

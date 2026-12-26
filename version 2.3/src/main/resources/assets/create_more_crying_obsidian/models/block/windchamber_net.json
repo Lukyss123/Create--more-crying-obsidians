@@ -1,0 +1,11 @@
+{
+  "parent": "create_more_crying_obsidian:custom/nozzle_wind_chamber",
+  "textures": {
+    "all": "create_more_crying_obsidian:block/net",
+    "particle": "create_more_crying_obsidian:block/net",
+    "1": "create_more_crying_obsidian:block/net",
+    "2": "create_more_crying_obsidian:block/noozle_wind_chamber_rim",
+    "missing": "create_more_crying_obsidian:block/"
+  },
+  "render_type": "solid"
+}

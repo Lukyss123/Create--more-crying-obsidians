@@ -1,0 +1,12 @@
+{
+  "parent": "create_more_crying_obsidian:custom/reinforced_launcher_obsidian_block",
+  "textures": {
+    "all": "create_more_crying_obsidian:block/crying_obs_launch",
+    "particle": "create_more_crying_obsidian:block/crying_obs_launch",
+    "3": "create_more_crying_obsidian:block/crying_obs_launch",
+    "4": "create_more_crying_obsidian:block/crying_reinforcd_obsidian_bottom",
+    "5": "create_more_crying_obsidian:block/crying_obs_launch_inside",
+    "missing": "create_more_crying_obsidian:block/"
+  },
+  "render_type": "cutout_mipped"
+}

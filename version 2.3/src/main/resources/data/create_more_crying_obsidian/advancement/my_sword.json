@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "create_more_crying_obsidian:blaze_blade"
+    },
+    "title": {
+      "translate": "advancements.my_sword.title"
+    },
+    "description": {
+      "translate": "advancements.my_sword.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "my_sword_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "minecraft:nether/obtain_blaze_rod"
+}

@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:ReinforcedPinkCryingObsidian"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "CUSTOM:DecorativeReinforcedPinkCryingObsidian",
+      "CUSTOM:DecorativeReinforcedPinkCryingObsidian",
+      "",
+      "CUSTOM:DecorativeReinforcedPinkCryingObsidian",
+      "CUSTOM:DecorativeReinforcedPinkCryingObsidian"
+    ],
+    "recipeReturnStack": "CUSTOM:ReinforcedPinkCryingObsidian",
+    "name": "derecotive_reinforced_pink_craft_back",
+    "namespace": "mod"
+  }
+}

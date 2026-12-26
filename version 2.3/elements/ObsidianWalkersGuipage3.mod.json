@@ -1,0 +1,298 @@
+{
+  "_fv": 89,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 176,
+    "height": 166,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "button",
+        "data": {
+          "name": "button_back",
+          "text": "Back",
+          "isUndecorated": false,
+          "onClick": "ObsidianCoatedNetheriteToolsPage3open",
+          "width": 45,
+          "height": 20,
+          "x": 191,
+          "y": 175,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_other",
+          "text": {
+            "fixedValue": "Obsidian Walkers"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 171,
+          "y": 43,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "obsidian_walkers_inv.png",
+          "use1Xscale": false,
+          "x": 195,
+          "y": 57,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_obsidian_coated_netherite_ingot",
+          "text": {
+            "fixedValue": "Obsidian Walkers"
+          },
+          "width": 36,
+          "height": 36,
+          "x": 195,
+          "y": 57,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_obsidian_walker_let_you_walk_on",
+          "text": {
+            "fixedValue": "Obsidian Walker lets you walk on "
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 96,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_lava",
+          "text": {
+            "fixedValue": "Lava."
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 106,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_when_you_swim_in_lava",
+          "text": {
+            "fixedValue": "If you swim in lava without "
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 116,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_be_lounched_up",
+          "text": {
+            "fixedValue": "fire resistance, you will be"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 126,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_will_be_lounched_up",
+          "text": {
+            "fixedValue": "launched upwards. If you have "
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 136,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_fire_resistance_crouch_to_be_lou",
+          "text": {
+            "fixedValue": "fire resistance, crouch to be "
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 146,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_they_will_save_you_in_end_void_t",
+          "text": {
+            "fixedValue": "launched. "
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 156,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_the_end_void_too",
+          "text": {
+            "fixedValue": "you in the End void with 1 HP."
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "displayCondition": "BootsShowRequirement",
+          "x": 135,
+          "y": 166,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_sskglitchedtexttexttexttexttext",
+          "text": {
+            "fixedValue": "§kGlitchedTextTextTextTextTex"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "displayCondition": "BootsShowRequirementNot",
+          "x": 135,
+          "y": 166,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_sskglitchedtexttexttext",
+          "text": {
+            "fixedValue": "§kGlitchedTextTextTex"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "displayCondition": "BootsShowRequirementNot",
+          "x": 184,
+          "y": 156,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_they_will_also_save",
+          "text": {
+            "fixedValue": "They will also save "
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "displayCondition": "BootsShowRequirement",
+          "x": 184,
+          "y": 156,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_require_advancement_denied_by_t",
+          "text": {
+            "fixedValue": "Require Advancement \"Denied By The Depths\""
+          },
+          "displayCondition": "BootsShowRequirementNot",
+          "width": 108,
+          "height": 19,
+          "x": 183,
+          "y": 156,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_require_advancement_denied_by_t1",
+          "text": {
+            "fixedValue": "Require Advancement \"Denied By The Depths\""
+          },
+          "displayCondition": "BootsShowRequirementNot",
+          "width": 48,
+          "height": 9,
+          "x": 135,
+          "y": 166,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

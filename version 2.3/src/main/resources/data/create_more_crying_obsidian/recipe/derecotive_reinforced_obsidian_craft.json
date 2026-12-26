@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "create_more_crying_obsidian:reinforced_obsidian"
+    }
+  ],
+  "result": {
+    "id": "create_more_crying_obsidian:decorative_reinforced_obsidian",
+    "count": 4
+  }
+}

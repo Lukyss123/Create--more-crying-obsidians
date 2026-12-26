@@ -1,0 +1,20 @@
+{
+  "_fv": 89,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Potion of Better Slow Falling",
+    "splashName": "Splash Potion of Better Slow Falling",
+    "lingeringName": "Lingering Potion of Better Slow Falling",
+    "arrowName": "Arrow of Better Slow Falling",
+    "effects": [
+      {
+        "effect": "CUSTOM:BetterSlowFallingEf",
+        "duration": 4800,
+        "infinite": false,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

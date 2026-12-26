@@ -1,0 +1,56 @@
+{
+  "_fv": 89,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "Withering",
+    "icon": "withering_stage_2",
+    "color": {
+      "value": -12639189,
+      "falpha": 0.0
+    },
+    "onAddedSound": "",
+    "isInstant": false,
+    "mobEffectCategory": "HARMFUL",
+    "renderStatusInInventory": true,
+    "renderStatusInHUD": true,
+    "isCuredbyHoney": true,
+    "modifiers": [
+      {
+        "attribute": "MOVEMENT_SPEED",
+        "amount": -0.2,
+        "operation": "ADD_MULTIPLIED_TOTAL"
+      },
+      {
+        "attribute": "MINING_EFFICIENCY",
+        "amount": -0.35,
+        "operation": "ADD_MULTIPLIED_TOTAL"
+      },
+      {
+        "attribute": "SUBMERGED_MINING_SPEED",
+        "amount": -0.15,
+        "operation": "ADD_MULTIPLIED_TOTAL"
+      },
+      {
+        "attribute": "SWIM_SPEED",
+        "amount": -0.2,
+        "operation": "ADD_MULTIPLIED_TOTAL"
+      },
+      {
+        "attribute": "BLOCK_REACH",
+        "amount": -0.15,
+        "operation": "ADD_MULTIPLIED_TOTAL"
+      },
+      {
+        "attribute": "ENTITY_REACH",
+        "amount": -0.15,
+        "operation": "ADD_MULTIPLIED_TOTAL"
+      },
+      {
+        "attribute": "MAX_HEALTH",
+        "amount": -0.2,
+        "operation": "ADD_MULTIPLIED_TOTAL"
+      }
+    ],
+    "onExpired": "WitheringStage2EffectExpires"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "create_more_crying_obsidian:obsidian_coated_netherite"
+    },
+    "title": {
+      "translate": "advancements.better_than_netherite.title"
+    },
+    "description": {
+      "translate": "advancements.better_than_netherite.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "better_than_netherite_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "create_more_crying_obsidian:obsidian_coated_netherite",
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "minecraft:nether/obtain_ancient_debris"
+}

@@ -1,0 +1,14 @@
+{
+  "parent": "create_more_crying_obsidian:custom/wind_chamber",
+  "textures": {
+    "all": "create_more_crying_obsidian:block/wind_chamber_side",
+    "particle": "create_more_crying_obsidian:block/wind_chamber_side",
+    "0": "create_more_crying_obsidian:block/wind_chamber_glass",
+    "1": "create_more_crying_obsidian:block/shaft_hole",
+    "2": "create_more_crying_obsidian:block/wind_chamber_side",
+    "3": "create:block/andesite_casing",
+    "4": "create_more_crying_obsidian:block/wind_chamber_vent_empty",
+    "missing": "create_more_crying_obsidian:block/"
+  },
+  "render_type": "cutout"
+}

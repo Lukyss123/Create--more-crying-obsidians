@@ -1,0 +1,41 @@
+{
+  "_fv": 89,
+  "_type": "tool",
+  "definition": {
+    "toolType": "Pickaxe",
+    "renderType": 0,
+    "blockingRenderType": 0,
+    "texture": "obsidian_coated_netherite_pickaxe",
+    "customModelName": "Normal",
+    "blockingModelName": "Normal blocking",
+    "guiTexture": "",
+    "name": "Obsidian Coated Netherite Pickaxe",
+    "rarity": "UNCOMMON",
+    "specialInformation": {
+      "fixedValue": []
+    },
+    "creativeTabs": [
+      "CUSTOM:Cryingobsidiantab"
+    ],
+    "efficiency": 9.5,
+    "attackSpeed": 1.2000000000000002,
+    "enchantability": 15,
+    "damageVsEntity": 7.0,
+    "usageCount": 2532,
+    "glowCondition": {
+      "fixedValue": false
+    },
+    "repairItems": [
+      "CUSTOM:ObsidianCoatedNetherite"
+    ],
+    "immuneToFire": true,
+    "blockDropsTier": "NETHERITE",
+    "blocksAffected": [],
+    "attributeModifiers": [],
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "onRightClickedOnBlock": "ObsidiancoatednetheritepickaxeRightclickedOnBlock",
+    "onItemInUseTick": "ObsidiancoatednetheritepickaxeToolInHandTick",
+    "onBlockDestroyedWithTool": "ObsidiancoatednetheritepickaxeBlockDestroyedWithTool"
+  }
+}

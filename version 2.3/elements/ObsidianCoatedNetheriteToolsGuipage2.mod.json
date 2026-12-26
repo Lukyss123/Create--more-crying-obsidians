@@ -1,0 +1,312 @@
+{
+  "_fv": 89,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 176,
+    "height": 166,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "button",
+        "data": {
+          "name": "button_back",
+          "text": "Back",
+          "isUndecorated": false,
+          "onClick": "BackButon1Page",
+          "width": 45,
+          "height": 20,
+          "x": 191,
+          "y": 175,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_other",
+          "text": {
+            "fixedValue": "Obsidian Coated Netherite"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 150,
+          "y": 42,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_obsidian_coate_netherite_sword_i",
+          "image": "obsidian_coate_netherite_pickaxe_inv.png",
+          "hoveredImage": "",
+          "onClick": "ObsidianCoatedNetheritePickaxePage3open",
+          "x": 232,
+          "y": 75,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_obsidian_coate_netherite_axe_inv",
+          "image": "obsidian_coated_netherite_axe_new_inv.png",
+          "hoveredImage": "",
+          "onClick": "ObsidianCoatedNetheriteAxePage3open",
+          "x": 196,
+          "y": 75,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_obsidian_coate_netherite_pickaxe",
+          "image": "obsidian_coate_netherite_showel_inv.png",
+          "hoveredImage": "",
+          "onClick": "ObsidianCoatedNetheriteShowelPage3open",
+          "x": 160,
+          "y": 111,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_better_slow_faling_inv",
+          "image": "obsidian_coate_netherite_sword_inv.png",
+          "hoveredImage": "",
+          "onClick": "ObsidianCoatedNetheriteSwordPage3open",
+          "x": 160,
+          "y": 75,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_obsidian_coate_netherite_hoe_inv",
+          "image": "obsidian_coate_netherite_hoe_inv.png",
+          "hoveredImage": "",
+          "onClick": "ObsidianCoatedNetheriteHoePage3open",
+          "x": 196,
+          "y": 111,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_obsidian_walkers_inv",
+          "image": "obsidian_walkers_inv.png",
+          "hoveredImage": "",
+          "onClick": "ObsidianWalkerslPage3open",
+          "x": 232,
+          "y": 111,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_tools",
+          "text": {
+            "fixedValue": "Tools"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 200,
+          "y": 53,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_obsidian_coated_netherite_sword",
+          "text": {
+            "fixedValue": "Obsidian Coated Netherite Sword"
+          },
+          "width": 36,
+          "height": 36,
+          "x": 160,
+          "y": 75,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_obsidian_coated_netherite_axe",
+          "text": {
+            "fixedValue": "Obsidian Coated Netherite Axe"
+          },
+          "width": 36,
+          "height": 36,
+          "x": 196,
+          "y": 75,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_obsidian_coated_netherite_pickax",
+          "text": {
+            "fixedValue": "Obsidian Coated Netherite Pickaxe"
+          },
+          "width": 36,
+          "height": 36,
+          "x": 232,
+          "y": 75,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_obsidian_coated_netherite_showel",
+          "text": {
+            "fixedValue": "Obsidian Coated Netherite Showel"
+          },
+          "width": 36,
+          "height": 36,
+          "x": 160,
+          "y": 111,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_obsidian_coated_netherite_hoe",
+          "text": {
+            "fixedValue": "Obsidian Coated Netherite Hoe"
+          },
+          "width": 36,
+          "height": 36,
+          "x": 196,
+          "y": 111,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_obsidian_walkers",
+          "text": {
+            "fixedValue": "Obsidian Walkers"
+          },
+          "width": 36,
+          "height": 36,
+          "x": 232,
+          "y": 111,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "compmacted_colorful_obsidian_dust_inv.png",
+          "use1Xscale": true,
+          "displayCondition": "DustguiNot",
+          "x": 269,
+          "y": 176,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "inv_inv.png",
+          "use1Xscale": true,
+          "x": 141,
+          "y": 176,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "obsidian_dust_inv.png",
+          "use1Xscale": true,
+          "displayCondition": "Dustgui",
+          "x": 269,
+          "y": 176,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_empty_buton_small",
+          "image": "empty_buton_small.png",
+          "hoveredImage": "",
+          "onClick": "WhatDoYouMeanBottomRightSlotOfInventoryPage3open",
+          "x": 141,
+          "y": 176,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_empty_buton_small1",
+          "image": "empty_buton_small.png",
+          "hoveredImage": "",
+          "onClick": "ColorfulObsidianDustsPage3open",
+          "x": 269,
+          "y": 176,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_colorful_obsidian_dusts",
+          "text": {
+            "fixedValue": "Colorful Obsidian Dusts"
+          },
+          "width": 18,
+          "height": 18,
+          "x": 269,
+          "y": 176,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_what_do_you_mean_bottom_right_sl",
+          "text": {
+            "fixedValue": "Magical inventory slot"
+          },
+          "width": 18,
+          "height": 18,
+          "x": 141,
+          "y": 176,
+          "locked": false
+        }
+      }
+    ],
+    "onTick": "OtherGuipage2ThisGUIIsOpened",
+    "onClosed": "OtherGuipage2ThisGUIIsOpenednotTick",
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

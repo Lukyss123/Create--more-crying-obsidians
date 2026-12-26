@@ -1,0 +1,21 @@
+{
+  "_fv": 89,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "Bootsend",
+    "icon": "boots_end",
+    "color": {
+      "value": -1,
+      "falpha": 0.0
+    },
+    "particle": "CUSTOM:EmptyParticle",
+    "onAddedSound": "",
+    "isInstant": false,
+    "mobEffectCategory": "NEUTRAL",
+    "renderStatusInInventory": false,
+    "renderStatusInHUD": false,
+    "isCuredbyHoney": false,
+    "modifiers": [],
+    "onActiveTick": "BootsendOnEffectActiveTick"
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "_fv": 89,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 176,
+    "height": 166,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "button",
+        "data": {
+          "name": "button_back",
+          "text": "Back",
+          "isUndecorated": false,
+          "onClick": "ObsidianCoatedNetheriteToolsPage3open",
+          "width": 45,
+          "height": 20,
+          "x": 191,
+          "y": 175,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_other",
+          "text": {
+            "fixedValue": "Obsidian Coated Netherite Pickaxe"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 130,
+          "y": 43,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "obsidian_coate_netherite_pickaxe_inv.png",
+          "use1Xscale": false,
+          "x": 195,
+          "y": 57,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_obsidian_coated_netherite",
+          "text": {
+            "fixedValue": "Obsidian Coated Netherite"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 95,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_ingot_is_used_for_making",
+          "text": {
+            "fixedValue": "Pickaxe is slightly better "
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 104,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_obsidian_coated_netherite_ingot",
+          "text": {
+            "fixedValue": "Obsidian Coated Netherite Pickaxe"
+          },
+          "width": 36,
+          "height": 36,
+          "x": 195,
+          "y": 57,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_on_lava_work_in_all_8_direction",
+          "text": {
+            "fixedValue": "than Netherite Pickaxe. While "
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 113,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_works_in_all_8_directions",
+          "text": {
+            "fixedValue": "mining there is a chance to "
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 122,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_when_rightclick_on_a_block",
+          "text": {
+            "fixedValue": "duplicate ore loot in exchange "
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 131,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_obsidian",
+          "text": {
+            "fixedValue": "for colorful obsidian dust."
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 140,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_transform_it_into_cracked_obsidi",
+          "text": {
+            "fixedValue": "Does not stack with Silk Touch"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 149,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_in_case_of_reinforced_obsidians",
+          "text": {
+            "fixedValue": "Also has a Right-Click ability"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 158,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_drop_netherite_ingot",
+          "text": {
+            "fixedValue": "(same as Obsidian Breaker)"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 167,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_obsidian_breaker",
+          "text": {
+            "fixedValue": "↪ Obsidian Breaker"
+          },
+          "width": 86,
+          "height": 9,
+          "x": 183,
+          "y": 166,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_empty_button",
+          "image": "empty_button.png",
+          "hoveredImage": "",
+          "onClick": "ObsidianBreakerPage3open",
+          "x": 183,
+          "y": 166,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_empty_button1",
+          "image": "empty_button.png",
+          "hoveredImage": "",
+          "onClick": "ObsidianBreakerPage3open",
+          "x": 219,
+          "y": 166,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_colorful_obsidian_dusts",
+          "text": {
+            "fixedValue": "↪ Colorful Obsidian Dusts"
+          },
+          "width": 65,
+          "height": 8,
+          "x": 201,
+          "y": 141,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_empty_button2",
+          "image": "empty_button.png",
+          "hoveredImage": "",
+          "onClick": "ColorfulObsidianDustsPage3open",
+          "x": 201,
+          "y": 141,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_empty_button3",
+          "image": "empty_button.png",
+          "hoveredImage": "",
+          "onClick": "ColorfulObsidianDustsPage3open",
+          "x": 216,
+          "y": 141,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

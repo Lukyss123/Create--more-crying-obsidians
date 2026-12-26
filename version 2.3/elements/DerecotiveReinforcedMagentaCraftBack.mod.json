@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:ReinforcedMagentaCryingObsidian"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "CUSTOM:DecorativeReinforcedMagentaCryingObsidian",
+      "CUSTOM:DecorativeReinforcedMagentaCryingObsidian",
+      "",
+      "CUSTOM:DecorativeReinforcedMagentaCryingObsidian",
+      "CUSTOM:DecorativeReinforcedMagentaCryingObsidian"
+    ],
+    "recipeReturnStack": "CUSTOM:ReinforcedMagentaCryingObsidian",
+    "name": "derecotive_reinforced_magenta_craft_back",
+    "namespace": "mod"
+  }
+}

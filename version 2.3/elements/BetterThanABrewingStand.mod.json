@@ -1,0 +1,24 @@
+{
+  "_fv": 89,
+  "_type": "achievement",
+  "definition": {
+    "achievementName": "Better Than A Brewing Stand",
+    "achievementDescription": "Place every form of Reinforced Obsidian",
+    "achievementIcon": "CUSTOM:ReinforcedColorfulCryingObsidian",
+    "background": "Default",
+    "disableDisplay": false,
+    "showPopup": true,
+    "announceToChat": true,
+    "hideIfNotCompleted": false,
+    "rewardLoot": [
+      "BetterThanABrewingStandReward"
+    ],
+    "rewardRecipes": [
+      "ObsidianActivatorCraft"
+    ],
+    "rewardXP": 50,
+    "achievementType": "challenge",
+    "parent": "CUSTOM:ObsidianActivatoradvancment",
+    "triggerxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"advancement_trigger\" deletable=\"false\" x=\"66\" y=\"26\"><next><block type=\"block_placed\"><value name=\"block\"><block type=\"mcitem_allblocks\"><field name=\"value\">CUSTOM:ReinforcedObsidian</field></block></value><next><block type=\"block_placed\"><value name=\"block\"><block type=\"mcitem_allblocks\"><field name=\"value\">CUSTOM:ReinforcedColorfulCryingObsidian</field></block></value><next><block type=\"block_placed\"><value name=\"block\"><block type=\"mcitem_allblocks\"><field name=\"value\">CUSTOM:ReinforcedWhiteCryingObsidian</field></block></value><next><block type=\"block_placed\"><value name=\"block\"><block type=\"mcitem_allblocks\"><field name=\"value\">CUSTOM:ReinforcedLightGrayCryingObsidian</field></block></value><next><block type=\"block_placed\"><value name=\"block\"><block type=\"mcitem_allblocks\"><field name=\"value\">CUSTOM:ReinforcedGrayCryingObsidian</field></block></value><next><block type=\"block_placed\"><value name=\"block\"><block type=\"mcitem_allblocks\"><field name=\"value\">CUSTOM:ReinforcedBrownCryingObsidian</field></block></value><next><block type=\"block_placed\"><value name=\"block\"><block type=\"mcitem_allblocks\"><field name=\"value\">CUSTOM:ReinforcedRedCryingObsidian</field></block></value><next><block type=\"block_placed\"><value name=\"block\"><block type=\"mcitem_allblocks\"><field name=\"value\">CUSTOM:ReinforcedOrangeCryingObsidian</field></block></value><next><block type=\"block_placed\"><value name=\"block\"><block type=\"mcitem_allblocks\"><field name=\"value\">CUSTOM:ReinforcedYellowCryingObsidian</field></block></value><next><block type=\"block_placed\"><value name=\"block\"><block type=\"mcitem_allblocks\"><field name=\"value\">CUSTOM:ReinforcedLimeCryingObsidian</field></block></value><next><block type=\"block_placed\"><value name=\"block\"><block type=\"mcitem_allblocks\"><field name=\"value\">CUSTOM:ReinforcedGreenCryingObsidian</field></block></value><next><block type=\"block_placed\"><value name=\"block\"><block type=\"mcitem_allblocks\"><field name=\"value\">CUSTOM:ReinforcedWaitingCyanCryingObsidian</field></block></value><next><block type=\"block_placed\"><value name=\"block\"><block type=\"mcitem_allblocks\"><field name=\"value\">CUSTOM:ReinforcedWaitingLightBlueCryingObsidian</field></block></value><next><block type=\"block_placed\"><value name=\"block\"><block type=\"mcitem_allblocks\"><field name=\"value\">CUSTOM:ReinforcedWaitingBlueCryingObsidian</field></block></value><next><block type=\"block_placed\"><value name=\"block\"><block type=\"mcitem_allblocks\"><field name=\"value\">CUSTOM:ReinforcedWaitingCryingObsidian</field></block></value><next><block type=\"block_placed\"><value name=\"block\"><block type=\"mcitem_allblocks\"><field name=\"value\">CUSTOM:ReinforcedWaitingMagentaCryingObsidian</field></block></value><next><block type=\"block_placed\"><value name=\"block\"><block type=\"mcitem_allblocks\"><field name=\"value\">CUSTOM:ReinforcedWaitingPinkCryingObsidian</field></block></value></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block><shadow type=\"custom_trigger\"></shadow></next></block></xml>"
+  }
+}

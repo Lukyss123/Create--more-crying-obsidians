@@ -1,0 +1,216 @@
+{
+  "display": {
+    "icon": {
+      "id": "create_more_crying_obsidian:reinforced_colorful_crying_obsidian"
+    },
+    "title": {
+      "translate": "advancements.better_than_a_brewing_stand.title"
+    },
+    "description": {
+      "translate": "advancements.better_than_a_brewing_stand.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "better_than_a_brewing_stand_0": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "create_more_crying_obsidian:reinforced_obsidian"
+          }
+        ]
+      }
+    },
+    "better_than_a_brewing_stand_1": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "create_more_crying_obsidian:reinforced_colorful_crying_obsidian"
+          }
+        ]
+      }
+    },
+    "better_than_a_brewing_stand_2": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "create_more_crying_obsidian:reinforced_white_crying_obsidian"
+          }
+        ]
+      }
+    },
+    "better_than_a_brewing_stand_3": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "create_more_crying_obsidian:reinforced_light_gray_crying_obsidian"
+          }
+        ]
+      }
+    },
+    "better_than_a_brewing_stand_4": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "create_more_crying_obsidian:reinforced_gray_crying_obsidian"
+          }
+        ]
+      }
+    },
+    "better_than_a_brewing_stand_5": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "create_more_crying_obsidian:reinforced_brown_crying_obsidian"
+          }
+        ]
+      }
+    },
+    "better_than_a_brewing_stand_6": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "create_more_crying_obsidian:reinforced_red_crying_obsidian"
+          }
+        ]
+      }
+    },
+    "better_than_a_brewing_stand_7": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "create_more_crying_obsidian:reinforced_orange_crying_obsidian"
+          }
+        ]
+      }
+    },
+    "better_than_a_brewing_stand_8": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "create_more_crying_obsidian:reinforced_yellow_crying_obsidian"
+          }
+        ]
+      }
+    },
+    "better_than_a_brewing_stand_9": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "create_more_crying_obsidian:reinforced_lime_crying_obsidian"
+          }
+        ]
+      }
+    },
+    "better_than_a_brewing_stand_10": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "create_more_crying_obsidian:reinforced_green_crying_obsidian"
+          }
+        ]
+      }
+    },
+    "better_than_a_brewing_stand_11": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "create_more_crying_obsidian:reinforced_waiting_cyan_crying_obsidian"
+          }
+        ]
+      }
+    },
+    "better_than_a_brewing_stand_12": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "create_more_crying_obsidian:reinforced_waiting_light_blue_crying_obsidian"
+          }
+        ]
+      }
+    },
+    "better_than_a_brewing_stand_13": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "create_more_crying_obsidian:reinforced_waiting_blue_crying_obsidian"
+          }
+        ]
+      }
+    },
+    "better_than_a_brewing_stand_14": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "create_more_crying_obsidian:reinforced_waiting_crying_obsidian"
+          }
+        ]
+      }
+    },
+    "better_than_a_brewing_stand_15": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "create_more_crying_obsidian:reinforced_waiting_magenta_crying_obsidian"
+          }
+        ]
+      }
+    },
+    "better_than_a_brewing_stand_16": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "create_more_crying_obsidian:reinforced_waiting_pink_crying_obsidian"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 50,
+    "loot": [
+      "create_more_crying_obsidian:entities/better_than_a_brewing_stand"
+    ],
+    "recipes": [
+      "create_more_crying_obsidian:deleted_mod_element"
+    ]
+  },
+  "parent": "create_more_crying_obsidian:obsidian_activatoradvancment"
+}

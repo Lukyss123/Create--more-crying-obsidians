@@ -1,0 +1,10 @@
+{
+  "parent": "create_more_crying_obsidian:custom/reinforced_cogwheel",
+  "textures": {
+    "all": "create_more_crying_obsidian:block/cogwheel_reinforced_fin",
+    "particle": "create_more_crying_obsidian:block/cogwheel_reinforced_fin",
+    "4": "create_more_crying_obsidian:block/cogwheel_reinforced_fin",
+    "5": "create_more_crying_obsidian:block/cogwheel_axis_reinforced"
+  },
+  "render_type": "solid"
+}

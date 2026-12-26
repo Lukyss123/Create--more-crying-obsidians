@@ -1,0 +1,21 @@
+{
+  "_fv": 89,
+  "_type": "villagertrade",
+  "definition": {
+    "villagerProfession": "CLERIC",
+    "trades": [
+      {
+        "price1": "Items.EMERALD",
+        "countPrice1": 6,
+        "price2": "",
+        "countPrice2": 1,
+        "offer": "CUSTOM:ObsidianActivator",
+        "countOffer": 1,
+        "level": 4,
+        "maxTrades": 10,
+        "xp": 20,
+        "priceMultiplier": 0.09999999999999999
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "1": "cogwheel_reinforced_fin",
+        "2": "cogwheel_axis_reinforced",
+        "3": "reinforced_crying_obsidian",
+        "4": "crying_reinforcd_obsidian_bottom",
+        "5": "crying_obsidian",
+        "missing": ""
+      }
+    }
+  }
+}

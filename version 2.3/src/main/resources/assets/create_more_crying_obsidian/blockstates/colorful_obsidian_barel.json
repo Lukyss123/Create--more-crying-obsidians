@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "create_more_crying_obsidian:block/colorful_obsidian_barel"
+    },
+    "facing=east": {
+      "model": "create_more_crying_obsidian:block/colorful_obsidian_barel",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "create_more_crying_obsidian:block/colorful_obsidian_barel",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "create_more_crying_obsidian:block/colorful_obsidian_barel",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "create_more_crying_obsidian:block/colorful_obsidian_barel",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "create_more_crying_obsidian:block/colorful_obsidian_barel",
+      "x": 90
+    }
+  }
+}

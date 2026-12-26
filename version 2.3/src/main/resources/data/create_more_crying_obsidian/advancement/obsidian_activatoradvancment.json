@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "create_more_crying_obsidian:obsidian_activator"
+    },
+    "title": {
+      "translate": "advancements.obsidian_activatoradvancment.title"
+    },
+    "description": {
+      "translate": "advancements.obsidian_activatoradvancment.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "obsidian_activatoradvancment_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "minecraft:nether/brew_potion"
+}

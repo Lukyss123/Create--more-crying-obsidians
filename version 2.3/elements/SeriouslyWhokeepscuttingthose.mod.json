@@ -1,0 +1,20 @@
+{
+  "_fv": 89,
+  "_type": "achievement",
+  "definition": {
+    "achievementName": "Who keeps cutting those onions?",
+    "achievementDescription": "Obtain any color of crying obsidian",
+    "achievementIcon": "CUSTOM:Multicryingobsidian",
+    "background": "Default",
+    "disableDisplay": false,
+    "showPopup": true,
+    "announceToChat": true,
+    "hideIfNotCompleted": false,
+    "rewardLoot": [],
+    "rewardRecipes": [],
+    "rewardXP": 0,
+    "achievementType": "task",
+    "parent": "nether/obtain_crying_obsidian",
+    "triggerxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"advancement_trigger\" deletable=\"false\" x=\"40\" y=\"80\"><next><block type=\"item_in_inventory\"><value name=\"item\"><block type=\"item_predicate\"><mutation xmlns=\"http://www.w3.org/1999/xhtml\" inputs=\"0\"></mutation><field name=\"min\">1</field><field name=\"max\">64</field><value name=\"item\"><block type=\"any_item_in\" inline=\"true\"><mutation xmlns=\"http://www.w3.org/1999/xhtml\" inputs=\"17\"></mutation><field name=\"item0\">CUSTOM:Whitecryingobsidian</field><field name=\"item1\">CUSTOM:Lightgreycryingobsidian</field><field name=\"item2\">CUSTOM:Lightgreycryingobsidian</field><field name=\"item3\">CUSTOM:Lightgreycryingobsidian</field><field name=\"item4\">CUSTOM:Greycryingobsidian</field><field name=\"item5\">CUSTOM:Browncryingobsidian</field><field name=\"item6\">CUSTOM:Redcryingobsidian</field><field name=\"item7\">CUSTOM:Orangecryingobsidian</field><field name=\"item8\">CUSTOM:Yellowcryingobsidian</field><field name=\"item9\">CUSTOM:Limecryingobsidian</field><field name=\"item10\">CUSTOM:Greencryingobsidian</field><field name=\"item11\">CUSTOM:Cyancryingobsidian</field><field name=\"item12\">CUSTOM:Lightbluecryingobsidian</field><field name=\"item13\">CUSTOM:Bluecryingobsidian</field><field name=\"item14\">CUSTOM:Magentacryingobsidian</field><field name=\"item15\">CUSTOM:Pinkcryingobsidian</field><field name=\"item16\">CUSTOM:Multicryingobsidian</field></block></value></block></value></block><shadow type=\"custom_trigger\"></shadow></next></block></xml>"
+  }
+}

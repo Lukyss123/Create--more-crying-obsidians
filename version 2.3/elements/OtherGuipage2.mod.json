@@ -1,0 +1,480 @@
+{
+  "_fv": 89,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 176,
+    "height": 166,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "button",
+        "data": {
+          "name": "button_back",
+          "text": "Back",
+          "isUndecorated": false,
+          "onClick": "BackButon1Page",
+          "width": 45,
+          "height": 20,
+          "x": 191,
+          "y": 175,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_other",
+          "text": {
+            "fixedValue": "Misc"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 204,
+          "y": 42,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_other_gui",
+          "image": "other_gui.png",
+          "hoveredImage": "",
+          "onClick": "ObsidianActivatorPage3open",
+          "x": 214,
+          "y": 57,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "cracked_obsidian_inv_2.png",
+          "use1Xscale": true,
+          "x": 250,
+          "y": 93,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_obsidian_coated_netherite_ingot",
+          "image": "blaze_blade_inv.png",
+          "hoveredImage": "",
+          "onClick": "BlazeBladePage3open",
+          "x": 178,
+          "y": 57,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_obsidian_staff_inv",
+          "image": "obsidian_staff_inv.png",
+          "hoveredImage": "",
+          "onClick": "ObsidianStaffPage3open",
+          "x": 142,
+          "y": 57,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_obsidian_core_inv",
+          "image": "broken_sword_inv.png",
+          "hoveredImage": "",
+          "onClick": "BrokenSwordPage3open",
+          "x": 214,
+          "y": 93,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_obsidian_breaker_inv",
+          "image": "obsidian_breaker_inv.png",
+          "hoveredImage": "",
+          "onClick": "ObsidianBreakerPage3open",
+          "x": 142,
+          "y": 93,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_colorful_dusts",
+          "text": {
+            "fixedValue": "Colorful Dusts"
+          },
+          "width": 36,
+          "height": 36,
+          "x": 250,
+          "y": 57,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_obsidian_activator",
+          "text": {
+            "fixedValue": "Obsidian Activator"
+          },
+          "width": 36,
+          "height": 36,
+          "x": 214,
+          "y": 57,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_obsidian_coated_netherite_ingot",
+          "text": {
+            "fixedValue": "Blaze Blade"
+          },
+          "width": 36,
+          "height": 36,
+          "x": 178,
+          "y": 57,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_obsidian_staff",
+          "text": {
+            "fixedValue": "Obsidian Staff"
+          },
+          "width": 36,
+          "height": 36,
+          "x": 142,
+          "y": 57,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_obsidian_breaker",
+          "text": {
+            "fixedValue": "Obsidian Breaker"
+          },
+          "width": 36,
+          "height": 36,
+          "x": 142,
+          "y": 93,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_obsidian_upgrade",
+          "text": {
+            "fixedValue": "Heavy Shield"
+          },
+          "width": 36,
+          "height": 36,
+          "x": 178,
+          "y": 93,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_cracked_obsidian",
+          "text": {
+            "fixedValue": "Cracked Obsidian"
+          },
+          "width": 36,
+          "height": 36,
+          "x": 250,
+          "y": 93,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_obsidian_core",
+          "text": {
+            "fixedValue": "Broken Iron Sword"
+          },
+          "width": 36,
+          "height": 36,
+          "x": 214,
+          "y": 93,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "compmacted_colorful_obsidian_dust_inv.png",
+          "use1Xscale": false,
+          "displayCondition": "DustguiNot",
+          "x": 250,
+          "y": 57,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "obsidian_dust_inv.png",
+          "use1Xscale": false,
+          "displayCondition": "Dustgui",
+          "x": 250,
+          "y": 57,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_empty",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ColorfulObsidianDustsPage3open",
+          "width": 36,
+          "height": 20,
+          "x": 250,
+          "y": 57,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_empty1",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ColorfulObsidianDustsPage3open",
+          "width": 36,
+          "height": 20,
+          "x": 250,
+          "y": 73,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_better_slow_faling",
+          "text": {
+            "fixedValue": "Better Slow Falling"
+          },
+          "width": 36,
+          "height": 36,
+          "x": 214,
+          "y": 129,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_empty2",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "CrackedObsidianPage3open",
+          "width": 36,
+          "height": 20,
+          "x": 250,
+          "y": 93,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_empty3",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "CrackedObsidianPage3open",
+          "width": 36,
+          "height": 20,
+          "x": 250,
+          "y": 109,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "better_slow_faling_inv.png",
+          "use1Xscale": false,
+          "displayCondition": "PotionGui1",
+          "x": 214,
+          "y": 129,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "lingering_potion_of_better_slow_falling_inv.png",
+          "use1Xscale": false,
+          "displayCondition": "PotionGui3",
+          "x": 214,
+          "y": 129,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "splash_potion_of_better_slow_falling_inv.png",
+          "use1Xscale": false,
+          "displayCondition": "PotionGui2",
+          "x": 214,
+          "y": 129,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_empty4",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "BetterSlowFallingPage3open",
+          "width": 36,
+          "height": 20,
+          "x": 214,
+          "y": 128,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_empty5",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "BetterSlowFallingPage3open",
+          "width": 36,
+          "height": 20,
+          "x": 214,
+          "y": 145,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "heavy_shield_inv.png",
+          "use1Xscale": true,
+          "x": 178,
+          "y": 93,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_empty6",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "HeavyShieldPage3open",
+          "width": 36,
+          "height": 20,
+          "x": 178,
+          "y": 93,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_empty7",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "HeavyShieldPage3open",
+          "width": 36,
+          "height": 20,
+          "x": 178,
+          "y": 109,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "reinforced_crying_obsidian_launcher.png",
+          "use1Xscale": true,
+          "x": 178,
+          "y": 129,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_reinforced_crying_obsidian_launc",
+          "text": {
+            "fixedValue": "Reinforced Crying Obsidian Launcher"
+          },
+          "width": 36,
+          "height": 36,
+          "x": 178,
+          "y": 129,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_empty8",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ReinforcedCryingObsidianLauncherPage3open",
+          "width": 36,
+          "height": 20,
+          "x": 178,
+          "y": 129,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_empty9",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ReinforcedCryingObsidianLauncherPage3open",
+          "width": 36,
+          "height": 20,
+          "x": 178,
+          "y": 145,
+          "locked": false
+        }
+      }
+    ],
+    "onTick": "OtherGuipage2ThisGUIIsOpened",
+    "onClosed": "OtherGuipage2ThisGUIIsOpenednotTick",
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

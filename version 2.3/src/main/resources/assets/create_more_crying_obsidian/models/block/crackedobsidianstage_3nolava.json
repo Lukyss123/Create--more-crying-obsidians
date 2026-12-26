@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "create_more_crying_obsidian:block/cracked_obsidian_stage_3.2",
+    "particle": "create_more_crying_obsidian:block/cracked_obsidian_stage_3.2"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "create_more_crying_obsidian:custom/reinforced_obsidian_block",
+  "textures": {
+    "all": "create_more_crying_obsidian:block/reinforced_obsidian_activated",
+    "particle": "create_more_crying_obsidian:block/reinforced_obsidian_activated",
+    "3": "create_more_crying_obsidian:block/reinforced_obsidian_activated",
+    "4": "create_more_crying_obsidian:block/reinforcd_obsidian_bottom",
+    "5": "minecraft:block/obsidian",
+    "missing": "create_more_crying_obsidian:block/"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,20 @@
+{
+  "_fv": 89,
+  "_type": "achievement",
+  "definition": {
+    "achievementName": "King of all obsidians",
+    "achievementDescription": "Get all Obsidian Coated Netherite Gear",
+    "achievementIcon": "CUSTOM:Obsidiancoatednetheritepickaxe",
+    "background": "Default",
+    "disableDisplay": false,
+    "showPopup": true,
+    "announceToChat": true,
+    "hideIfNotCompleted": false,
+    "rewardLoot": [],
+    "rewardRecipes": [],
+    "rewardXP": 50,
+    "achievementType": "challenge",
+    "parent": "CUSTOM:BetterThanNetherite",
+    "triggerxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"advancement_trigger\" deletable=\"false\" x=\"40\" y=\"80\"><next><block type=\"item_in_inventory\"><value name=\"item\"><block type=\"item_predicate\"><mutation xmlns=\"http://www.w3.org/1999/xhtml\" inputs=\"0\"></mutation><field name=\"min\">1</field><field name=\"max\">64</field><value name=\"item\"><block type=\"mcitem_all\"><field name=\"value\">CUSTOM:ObsidianBoots.boots</field></block></value></block></value><next><block type=\"item_in_inventory\"><value name=\"item\"><block type=\"item_predicate\"><mutation xmlns=\"http://www.w3.org/1999/xhtml\" inputs=\"0\"></mutation><field name=\"min\">1</field><field name=\"max\">64</field><value name=\"item\"><block type=\"mcitem_all\"><field name=\"value\">CUSTOM:ObsidianSword</field></block></value></block></value><next><block type=\"item_in_inventory\"><value name=\"item\"><block type=\"item_predicate\"><mutation xmlns=\"http://www.w3.org/1999/xhtml\" inputs=\"0\"></mutation><field name=\"min\">1</field><field name=\"max\">64</field><value name=\"item\"><block type=\"mcitem_all\"><field name=\"value\">CUSTOM:ObsidianCoatedNetheriteHoe</field></block></value></block></value><next><block type=\"item_in_inventory\"><value name=\"item\"><block type=\"item_predicate\"><mutation xmlns=\"http://www.w3.org/1999/xhtml\" inputs=\"0\"></mutation><field name=\"min\">1</field><field name=\"max\">64</field><value name=\"item\"><block type=\"mcitem_all\"><field name=\"value\">CUSTOM:ObsidianCoatedNetheriteShovel</field></block></value></block></value><next><block type=\"item_in_inventory\"><value name=\"item\"><block type=\"item_predicate\"><mutation xmlns=\"http://www.w3.org/1999/xhtml\" inputs=\"0\"></mutation><field name=\"min\">1</field><field name=\"max\">64</field><value name=\"item\"><block type=\"mcitem_all\"><field name=\"value\">CUSTOM:Obsidiancoatednetheritepickaxe</field></block></value></block></value><next><block type=\"item_in_inventory\"><value name=\"item\"><block type=\"item_predicate\"><mutation xmlns=\"http://www.w3.org/1999/xhtml\" inputs=\"0\"></mutation><field name=\"min\">1</field><field name=\"max\">64</field><value name=\"item\"><block type=\"mcitem_all\"><field name=\"value\">CUSTOM:ObsidianCoatedNetheriteAxe</field></block></value></block></value></block></next></block></next></block></next></block></next></block></next></block><shadow type=\"custom_trigger\"></shadow></next></block></xml>"
+  }
+}

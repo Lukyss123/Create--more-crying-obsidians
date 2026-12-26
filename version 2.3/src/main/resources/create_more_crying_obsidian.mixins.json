@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.mcreator.createmorecryingobsidian.mixins",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "DivingBootsItemMixin",
+    "ObsidianLavaSwimmingMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

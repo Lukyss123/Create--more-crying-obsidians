@@ -1,0 +1,13 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "3": "crying_obs_launch",
+        "4": "crying_reinforcd_obsidian_bottom",
+        "5": "crying_obs_launch_inside",
+        "missing": ""
+      }
+    }
+  }
+}

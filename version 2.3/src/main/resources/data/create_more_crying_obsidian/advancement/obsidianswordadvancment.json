@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "create_more_crying_obsidian:obsidian_sword"
+    },
+    "title": {
+      "translate": "advancements.obsidianswordadvancment.title"
+    },
+    "description": {
+      "translate": "advancements.obsidianswordadvancment.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "obsidianswordadvancment_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 50
+  },
+  "parent": "create_more_crying_obsidian:better_than_netherite"
+}

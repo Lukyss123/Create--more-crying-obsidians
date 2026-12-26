@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "1": "axis_top",
+        "5": "cogwheel_axis_create"
+      }
+    }
+  }
+}

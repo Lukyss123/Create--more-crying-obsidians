@@ -1,0 +1,13 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "3": "reinforced_yellow_crying_obsidian",
+        "4": "yellow_reinforcd_obsidian_bottom",
+        "5": "yellow_crying_obsidian",
+        "missing": ""
+      }
+    }
+  }
+}

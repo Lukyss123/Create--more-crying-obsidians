@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "create_more_crying_obsidian:block/obsidian_coated_netherite_block",
+    "particle": "create_more_crying_obsidian:block/obsidian_coated_netherite_block"
+  },
+  "render_type": "solid"
+}

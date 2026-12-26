@@ -1,0 +1,52 @@
+{
+  "_fv": 89,
+  "_type": "fluid",
+  "definition": {
+    "name": "Powder Snow",
+    "bucketName": "Powder Snow Bucket",
+    "textureStill": "minecraft:powder_snow",
+    "textureFlowing": "minecraft:powder_snow",
+    "textureRenderOverlay": "",
+    "hasFog": false,
+    "fogStartDistance": {
+      "fixedValue": 0.0
+    },
+    "fogEndDistance": {
+      "fixedValue": 48.0
+    },
+    "tintType": "No tint",
+    "canMultiply": false,
+    "flowRate": 99999,
+    "levelDecrease": 6,
+    "slopeFindDistance": 1,
+    "spawnParticles": false,
+    "dripParticle": "ASH",
+    "flowStrength": 0.0,
+    "luminosity": 0,
+    "density": 1000,
+    "viscosity": 1000,
+    "temperature": 100,
+    "type": "WATER",
+    "generateBucket": false,
+    "textureBucket": "minecraft:amethyst_shard",
+    "creativeTabs": [
+      "CUSTOM:Cryingobsidiantab"
+    ],
+    "emptySound": "",
+    "rarity": "COMMON",
+    "specialInformation": {
+      "fixedValue": []
+    },
+    "resistance": 100.0,
+    "luminance": 0,
+    "lightOpacity": 5,
+    "emissiveRendering": false,
+    "tickRate": 1,
+    "ignitedByLava": false,
+    "flammability": 0,
+    "fireSpreadSpeed": 0,
+    "colorOnMap": "SNOW",
+    "onBlockAdded": "PowderSnowOnTickUpdate",
+    "onTickUpdate": "PowderSnowOnTickUpdate"
+  }
+}

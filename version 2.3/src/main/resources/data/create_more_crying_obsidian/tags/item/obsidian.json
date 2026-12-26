@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "create_more_crying_obsidian:pinkcryingobsidian",
+    "create_more_crying_obsidian:multicryingobsidian",
+    "create_more_crying_obsidian:limecryingobsidian",
+    "create_more_crying_obsidian:whitecryingobsidian",
+    "minecraft:obsidian",
+    "create_more_crying_obsidian:orangecryingobsidian",
+    "create_more_crying_obsidian:greencryingobsidian",
+    "create_more_crying_obsidian:yellowcryingobsidian",
+    "create_more_crying_obsidian:crackobsidian",
+    "create_more_crying_obsidian:cyancryingobsidian",
+    "create_more_crying_obsidian:magentacryingobsidian",
+    "create_more_crying_obsidian:lightbluecryingobsidian",
+    "create_more_crying_obsidian:redcryingobsidian",
+    "create_more_crying_obsidian:greycryingobsidian",
+    "create_more_crying_obsidian:browncryingobsidian",
+    "minecraft:crying_obsidian",
+    "create_more_crying_obsidian:lightgreycryingobsidian",
+    "create_more_crying_obsidian:bluecryingobsidian"
+  ]
+}

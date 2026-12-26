@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "create_more_crying_obsidian:decorative_reinforced_magenta_crying_obsidian"
+    }
+  },
+  "result": {
+    "id": "create_more_crying_obsidian:reinforced_magenta_crying_obsidian",
+    "count": 1
+  }
+}

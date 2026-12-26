@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "create_more_crying_obsidian:blocks/decorative_reinforced_pink_crying_obsidian",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "create_more_crying_obsidian:decorative_reinforced_pink_crying_obsidian"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "_fv": 89,
+  "_type": "tool",
+  "definition": {
+    "toolType": "Axe",
+    "renderType": 0,
+    "blockingRenderType": 0,
+    "texture": "obsidian_coated_netherite_axe.2",
+    "customModelName": "Normal",
+    "blockingModelName": "Normal blocking",
+    "guiTexture": "",
+    "name": "Obsidian Coated Netherite Axe",
+    "rarity": "UNCOMMON",
+    "specialInformation": {
+      "fixedValue": []
+    },
+    "creativeTabs": [
+      "CUSTOM:Cryingobsidiantab"
+    ],
+    "efficiency": 9.5,
+    "attackSpeed": 1.1,
+    "enchantability": 15,
+    "damageVsEntity": 10.0,
+    "usageCount": 2532,
+    "glowCondition": {
+      "fixedValue": false
+    },
+    "repairItems": [
+      "CUSTOM:ObsidianCoatedNetherite"
+    ],
+    "immuneToFire": true,
+    "blockDropsTier": "NETHERITE",
+    "blocksAffected": [],
+    "attributeModifiers": [],
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "onRightClickedInAir": "ObsidianCoatedNetheriteAxeRightclicked",
+    "onEntityHitWith": "ObsidianCoatedNetheriteAxeLivingEntityIsHitWithTool",
+    "onItemInUseTick": "ObsidianCoatedNetheriteAxeToolInHandTick"
+  }
+}

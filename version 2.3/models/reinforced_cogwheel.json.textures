@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "4": "cogwheel_reinforced_fin",
+        "5": "cogwheel_axis_reinforced"
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "id": "create_more_crying_obsidian:multicryingobsidian"
+    },
+    "title": {
+      "translate": "advancements.seriously_whokeepscuttingthose.title"
+    },
+    "description": {
+      "translate": "advancements.seriously_whokeepscuttingthose.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "seriously_whokeepscuttingthose_2": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "create_more_crying_obsidian:whitecryingobsidian",
+              "create_more_crying_obsidian:lightgreycryingobsidian",
+              "create_more_crying_obsidian:lightgreycryingobsidian",
+              "create_more_crying_obsidian:lightgreycryingobsidian",
+              "create_more_crying_obsidian:greycryingobsidian",
+              "create_more_crying_obsidian:browncryingobsidian",
+              "create_more_crying_obsidian:redcryingobsidian",
+              "create_more_crying_obsidian:orangecryingobsidian",
+              "create_more_crying_obsidian:yellowcryingobsidian",
+              "create_more_crying_obsidian:limecryingobsidian",
+              "create_more_crying_obsidian:greencryingobsidian",
+              "create_more_crying_obsidian:cyancryingobsidian",
+              "create_more_crying_obsidian:lightbluecryingobsidian",
+              "create_more_crying_obsidian:bluecryingobsidian",
+              "create_more_crying_obsidian:magentacryingobsidian",
+              "create_more_crying_obsidian:pinkcryingobsidian",
+              "create_more_crying_obsidian:multicryingobsidian"
+            ],
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "minecraft:nether/obtain_crying_obsidian"
+}

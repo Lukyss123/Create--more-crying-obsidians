@@ -1,0 +1,15 @@
+{
+  "parent": "create_more_crying_obsidian:custom/heavy_shield",
+  "textures": {
+    "0": "create_more_crying_obsidian:block/shield_shield_base_nopattern_512x512_6",
+    "particle": "create_more_crying_obsidian:item/shield_shield_base_nopattern_512x512_6"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "blocking": 1
+      },
+      "model": "create_more_crying_obsidian:item/heavy_shield_0"
+    }
+  ]
+}

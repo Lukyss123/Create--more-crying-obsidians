@@ -1,0 +1,7 @@
+{
+  "parent": "create_more_crying_obsidian:custom/heavy_shield_block",
+  "textures": {
+    "0": "create_more_crying_obsidian:block/shield_shield_base_nopattern_512x512_6",
+    "particle": "create_more_crying_obsidian:item/shield_shield_base_nopattern_512x512_6"
+  }
+}

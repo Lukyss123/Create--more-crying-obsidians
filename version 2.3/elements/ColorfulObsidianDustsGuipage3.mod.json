@@ -1,0 +1,299 @@
+{
+  "_fv": 89,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 176,
+    "height": 166,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "button",
+        "data": {
+          "name": "button_back",
+          "text": "Back",
+          "isUndecorated": false,
+          "onClick": "OtherBackPage2",
+          "width": 45,
+          "height": 20,
+          "x": 191,
+          "y": 175,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_obsidian_activator",
+          "text": {
+            "fixedValue": "Colorful Obsidian Dusts"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 156,
+          "y": 42,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "obsidian_dust_inv.png",
+          "use1Xscale": false,
+          "x": 177,
+          "y": 57,
+          "locked": false
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "compmacted_colorful_obsidian_dust_inv.png",
+          "use1Xscale": false,
+          "x": 213,
+          "y": 57,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_colorful_obsidian_dust",
+          "text": {
+            "fixedValue": "Colorful Obsidian Dust"
+          },
+          "width": 36,
+          "height": 36,
+          "x": 177,
+          "y": 57,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_compacted_colorful_obsidian_dust",
+          "text": {
+            "fixedValue": "Compacted Colorful Obsidian Dust"
+          },
+          "width": 36,
+          "height": 36,
+          "x": 213,
+          "y": 57,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_colorful_obsidian_dust_are_used",
+          "text": {
+            "fixedValue": "Colorful Obsidian Dusts are"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 96,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_used_for_crafting_and",
+          "text": {
+            "fixedValue": "used for crafting"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 106,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_for_obsidian_coated_netherite_to",
+          "text": {
+            "fixedValue": "Obsidian Coated Netherite Tools"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 126,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_a_magical_energy_for",
+          "text": {
+            "fixedValue": "and as a magical energy for"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 116,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_colorful_dust_1_uses",
+          "text": {
+            "fixedValue": "Colorful Obsidian Dust:"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 137,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_compacted_colorful_dust_10_uses",
+          "text": {
+            "fixedValue": "Compacted Colorful Dust:"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 156,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_10_usess",
+          "text": {
+            "fixedValue": "10 uses / 10 sec"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 164,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_1_use_sec",
+          "text": {
+            "fixedValue": "1 use / 1 sec"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 134,
+          "y": 145,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_obsidian_coated_netherite_too",
+          "text": {
+            "fixedValue": "↪  Obsidian Coated Netherite Tools"
+          },
+          "width": 157,
+          "height": 8,
+          "x": 133,
+          "y": 128,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_empty_button",
+          "image": "empty_button.png",
+          "hoveredImage": "",
+          "onClick": "ObsidianCoatedNetheriteToolsPage3open",
+          "x": 133,
+          "y": 128,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_empty_button1",
+          "image": "empty_button.png",
+          "hoveredImage": "",
+          "onClick": "ObsidianCoatedNetheriteToolsPage3open",
+          "x": 240,
+          "y": 128,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_empty_button2",
+          "image": "empty_button.png",
+          "hoveredImage": "",
+          "onClick": "ObsidianCoatedNetheriteToolsPage3open",
+          "x": 190,
+          "y": 128,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_empty_button3",
+          "image": "empty_button.png",
+          "hoveredImage": "",
+          "onClick": "ObsidianCoatedNetheriteToolsPage3open",
+          "x": 159,
+          "y": 128,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}
