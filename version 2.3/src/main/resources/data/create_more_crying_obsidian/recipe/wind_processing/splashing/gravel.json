@@ -1,0 +1,21 @@
+{
+  "type": "create_more_crying_obsidian:wind_processing",
+  "ingredients": [
+    {
+      "item": "minecraft:gravel"
+    }
+  ],
+  "results": [
+    {
+      "chance": 0.5,
+      "id": "minecraft:flint"
+    },
+    {
+      "chance": 0.25,
+      "id": "minecraft:iron_nugget"
+    }
+  ],
+"wind_type": "create:splashing",
+  "replaces": [ "create:splashing/gravel" ],
+  "processing_time": 150
+}

@@ -18,12 +18,14 @@ import net.minecraft.client.multiplayer.PlayerInfo;
 import net.minecraft.client.Minecraft;
 
 import net.mcreator.createmorecryingobsidian.init.CreateMoreCryingObsidianModItems;
+import net.mcreator.createmorecryingobsidian.init.CreateMoreCryingObsidianModBlocks;
 
 public class ReinforcedObsidianCamouflageRightclickedOnBlockProcedure {
 	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
 		if (entity == null)
 			return;
-		if ((world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(ResourceLocation.parse("create_more_crying_obsidian:reinforced_obsidians")))) {
+		if ((world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(ResourceLocation.parse("create_more_crying_obsidian:reinforced_obsidians")))
+				|| (world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == CreateMoreCryingObsidianModBlocks.REINFORCED_LAUNCHER.get()) {
 			if (!getBlockNBTLogic(world, BlockPos.containing(x, y, z), "CanBeCamouflaged")) {
 				if (!world.isClientSide()) {
 					BlockPos _bp = BlockPos.containing(x, y, z);
@@ -37,9 +39,9 @@ public class ReinforcedObsidianCamouflageRightclickedOnBlockProcedure {
 				}
 				if (getEntityGameType(entity) == GameType.SURVIVAL) {
 					if (entity instanceof LivingEntity _entity) {
-						ItemStack _setstack7 = new ItemStack(CreateMoreCryingObsidianModItems.REINFORCED_OBSIDIAN_CAMOUFLAGE.get()).copy();
-						_setstack7.setCount((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getCount() - 1);
-						_entity.setItemInHand(InteractionHand.MAIN_HAND, _setstack7);
+						ItemStack _setstack9 = new ItemStack(CreateMoreCryingObsidianModItems.REINFORCED_OBSIDIAN_CAMOUFLAGE.get()).copy();
+						_setstack9.setCount((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getCount() - 1);
+						_entity.setItemInHand(InteractionHand.MAIN_HAND, _setstack9);
 						if (_entity instanceof Player _player)
 							_player.getInventory().setChanged();
 					}

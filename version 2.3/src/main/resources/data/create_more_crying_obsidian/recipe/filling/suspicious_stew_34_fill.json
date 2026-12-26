@@ -1,0 +1,18 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "create_more_crying_obsidian:bucket_of_suspicious_stew_12"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 250,
+      "fluid": "create_more_crying_obsidian:suspicious_stew"
+    }
+  ],
+  "results": [
+    {
+      "id": "create_more_crying_obsidian:bucket_of_suspicious_stew_34"
+    }
+  ]
+}

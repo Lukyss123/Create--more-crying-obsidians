@@ -1,0 +1,18 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 250,
+      "fluid": "create_more_crying_obsidian:mushroom_stew"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:mushroom_stew"
+    }
+  ]
+}

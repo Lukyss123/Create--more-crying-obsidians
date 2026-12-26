@@ -10933,7 +10933,7 @@
           "src/main/java/net/mcreator/createmorecryingobsidian/procedures/ObsidianCoatedNetheriteHoeBlockDestroyedWithToolProcedure.java"
         ]
       },
-      "path": "~/Tools"
+      "path": "~/Tools/procedures"
     },
     {
       "name": "ObsidianCoatedNetheriteShovelBlockDestroyedWithTool",
@@ -10960,7 +10960,7 @@
           "src/main/java/net/mcreator/createmorecryingobsidian/procedures/ObsidianCoatedNetheriteShovelBlockDestroyedWithToolProcedure.java"
         ]
       },
-      "path": "~/Tools"
+      "path": "~/Tools/procedures"
     },
     {
       "name": "EmptyParticle",
@@ -11576,6 +11576,7 @@
     ],
     "ITEMS:minecraft:enchantable/durability": [
       "~ObsidianStaff@CUSTOM:ObsidianStaff",
+      "~FlyingRing@CUSTOM:FlyingRing",
       "CUSTOM:HeavyShield"
     ],
     "BLOCKS:mod:boots_obsidian": [
@@ -11610,13 +11611,11 @@
       "~Obsidiancoatednetheritepickaxe@CUSTOM:Obsidiancoatednetheritepickaxe",
       "~Obsidianbreaker@CUSTOM:Obsidianbreaker"
     ],
-    "ITEMS:minecraft:foot_armor": [
-      "~ObsidianBoots@CUSTOM:ObsidianBoots.boots"
-    ],
     "ITEMS:minecraft:swords": [
       "~UnfinishedBlazeBlade@CUSTOM:UnfinishedBlazeBlade",
       "~AlmostBrokenIronSword@CUSTOM:AlmostBrokenIronSword",
-      "~ObsidianSword@CUSTOM:ObsidianSword"
+      "~ObsidianSword@CUSTOM:ObsidianSword",
+      "CUSTOM:BlazeBlade"
     ],
     "ITEMS:minecraft:hoes": [
       "~ObsidianCoatedNetheriteHoe@CUSTOM:ObsidianCoatedNetheriteHoe"
@@ -11639,6 +11638,9 @@
     ],
     "ITEMS:minecraft:beacon_payment_items": [
       "CUSTOM:ObsidianCoatedNetherite"
+    ],
+    "ITEMS:minecraft:foot_armor": [
+      "~ObsidianBoots@CUSTOM:ObsidianBoots.boots"
     ]
   },
   "tab_element_order": {
@@ -11829,7 +11831,7 @@
       "block.create_more_crying_obsidian.crackedobsidianstage_1": "Slightly Cracked Obsidian",
       "block.create_more_crying_obsidian.crackedobsidianstage_2": "Medium Cracked Obsidian",
       "block.create_more_crying_obsidian.crackedobsidianstage_3": "Fully Cracked Obsidian",
-      "item.create_more_crying_obsidian.obsidian_boots_boots": "Obsidian walkers",
+      "item.create_more_crying_obsidian.obsidian_boots_boots": "Obsidian Walkers",
       "item.create_more_crying_obsidian.obsidian_boots_boots.description_0": "Allows walking on lava",
       "item.create_more_crying_obsidian.obsidian_staff": "Obsidian Staff",
       "item.create_more_crying_obsidian.obsidian_staff.description_0": "On Right-Click temporarily solidifies lava",
@@ -11939,7 +11941,7 @@
       "item.minecraft.lingering_potion.effect.better_slow_falling_long": "Lingering Potion of Better Slow Falling",
       "key.create_more_crying_obsidian.walkerstogle": "Obsidians Walkers toggle",
       "gui.create_more_crying_obsidian.page_1help.tooltip_obsidian_coated_netherite_tools": "Obsidian Coated Netherite Tools",
-      "gui.create_more_crying_obsidian.page_1help.tooltip_other": "Misc",
+      "gui.create_more_crying_obsidian.page_1help.tooltip_other": "Misc | §4Might be outdated !!!",
       "gui.create_more_crying_obsidian.page_1help.button_empty": "",
       "gui.create_more_crying_obsidian.page_1help.button_empty7": "",
       "gui.create_more_crying_obsidian.page_1help.button_empty6": "",
@@ -11949,7 +11951,7 @@
       "gui.create_more_crying_obsidian.page_1help.button_empty3": "",
       "gui.create_more_crying_obsidian.page_1help.button_empty2": "",
       "gui.create_more_crying_obsidian.page_1help.button_empty1": "",
-      "gui.create_more_crying_obsidian.page_1help.tooltip_reinforced_crying_obsidians": "Obsidian Coated Netherite Tools",
+      "gui.create_more_crying_obsidian.page_1help.tooltip_reinforced_crying_obsidians": "Obsidian Coated Netherite Tools | §4Might be outdated !!!",
       "gui.create_more_crying_obsidian.reinforced_crying_obsidians_guipage_2.tooltip_reinforced_crying_obsidians": "Reinforced Crying Obsidians",
       "gui.create_more_crying_obsidian.page_1help.label_create_more_crying_obsidians": "Create: More Crying Obsidians",
       "gui.create_more_crying_obsidian.page_1help.label_guide": "Guide",
@@ -12644,7 +12646,34 @@
       "item.create_more_crying_obsidian.obsidian_coated_netherite_hoe.tooltip.behaviour3": "Has a _chance_ to not _consume_ charge.",
       "item.create_more_crying_obsidian.obsidian_coated_netherite_hoe.tooltip.condition2": "When Mining",
       "item.create_more_crying_obsidian.obsidian_coated_netherite_hoe.tooltip.condition3": "Passive Ability",
-      "block.create_more_crying_obsidian.obsidian_coated_netherite_block": "Obsidian Coated Netherite Block"
+      "block.create_more_crying_obsidian.obsidian_coated_netherite_block": "Obsidian Coated Netherite Block",
+      "item.create_more_crying_obsidian.reinforced_obsidian_camouflage.tooltip.summary": "Single-use item that allows Reinforced Obsidian\u0027s top side to disguise as _other blocks_.",
+      "item.create_more_crying_obsidian.reinforced_obsidian_camouflage.tooltip.condition1": "R-Click on Reinforced Obsidians",
+      "item.create_more_crying_obsidian.reinforced_obsidian_camouflage.tooltip.behaviour1": "_Consumes_ this item and enable _disguising_. Afterward, _R-Click_ the block with any block to consume it and apply its _texture_.",
+      "item.create_more_crying_obsidian.obsidian_boots_boots.tooltip.condition2": "When §ktajemství",
+      "item.create_more_crying_obsidian.obsidian_boots_boots.tooltip.behaviour2": "_Saves you_, at the cost of almost destroying your boots.",
+      "item.create_more_crying_obsidian.obsidian_activator.tooltip.summary": "A tool used to activate Reinforced Obsidians.",
+      "item.create_more_crying_obsidian.obsidian_activator.tooltip.condition1": "R-Click on Reinforced Obsidians",
+      "item.create_more_crying_obsidian.obsidian_activator.tooltip.behaviour1": "_Activates_ the Reinforced Obsidian (only needed once) and consumes the item.",
+      "item.create_more_crying_obsidian.leaky_bucket.tooltip.summary": "Allows for the removal of excess fluids, though anything scooped up leaks straight onto you.",
+      "item.create_more_crying_obsidian.leaky_bucket.tooltip.condition1": "R-Click on Fluid or Wind Chamber",
+      "item.create_more_crying_obsidian.leaky_bucket.tooltip.behaviour1": "_Destroys_ the fluid and spills it on you: _Water_ extinguishes you, _Lava_ sets you on fire, _Powder Snow_ freezes you, and _Milk_ removes your potion effects.",
+      "item.create_more_crying_obsidian.flying_ring.tooltip.summary": "A magical ring made from pure flying essence, so light it allows you to fly.",
+      "item.create_more_crying_obsidian.flying_ring.tooltip.condition1": "When in Inventory or Curios Slot",
+      "item.create_more_crying_obsidian.flying_ring.tooltip.behaviour1": "Grants the _Light Weighted_ effect. Loses _durability_ while in the air.",
+      "item.create_more_crying_obsidian.obsidian_staff.tooltip.summary": "Just an Obsidian Core on a stick. Sometimes, that\u0027s all you need.",
+      "item.create_more_crying_obsidian.obsidian_staff.tooltip.condition1": "R-Click near Lava",
+      "item.create_more_crying_obsidian.obsidian_staff.tooltip.behaviour1": "Temporarily turns Lava ahead of you into _Cracked Obsidian_ so you can walk across. Move fast before it melts back!",
+      "item.create_more_crying_obsidian.broken_iron_sword.tooltip.summary": "A shattered blade that has clearly seen better days. Still sharp enough to poke things, at least.",
+      "item.create_more_crying_obsidian.broken_iron_sword.tooltip.condition1": "On Hit",
+      "item.create_more_crying_obsidian.broken_iron_sword.tooltip.behaviour1": "Consumes the sword, deals _damage_, and applies _Weakness_ to the target for a few seconds.",
+      "create_more_crying_obsidian.ponder.reinforced_obsidian_camouflage.header": "Camouflaging Reinforced Blocks",
+      "create_more_crying_obsidian.ponder.reinforced_obsidian_camouflage.text_1": "Reinforced blocks can wear the top of another block as a disguise.",
+      "create_more_crying_obsidian.ponder.reinforced_obsidian_camouflage.text_2": "First, right-click the block with a Reinforced Camouflage. It is used up and the block can be customized from then on.",
+      "create_more_crying_obsidian.ponder.reinforced_obsidian_camouflage.text_3": "Then right-click the top with any block. Its texture is placed on top and the block is stored inside.",
+      "create_more_crying_obsidian.ponder.reinforced_obsidian_camouflage.text_4": "A wrench takes it off again and gives the block back. Breaking the block drops it too.",
+      "create_more_crying_obsidian.ponder.reinforced_obsidian_camouflage.text_5": "Right-clicking with the same block again switches which side of it is shown.",
+      "create_more_crying_obsidian.ponder.reinforced_obsidian_camouflage.text_6": "Only the top face can be camouflaged. Sneak while clicking to place blocks on top as usual."
     }
   },
   "metadata": {

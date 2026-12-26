@@ -1,0 +1,23 @@
+{
+    "type":"create:crushing",
+    "ingredients":[
+       {
+          "item":"create_more_crying_obsidian:multicryingobsidian"
+       }
+    ],
+    "processingTime":400,
+    "results":[
+       {
+	"count": 1,
+          "id":"create_more_crying_obsidian:colorful_obsidiandust"
+       },
+	{
+	 "chance":0.50,
+          "id":"create_more_crying_obsidian:colorful_obsidiandust"
+       },
+       {
+          "chance":0.25,
+          "id":"create:powdered_obsidian"
+       }
+    ]
+ }

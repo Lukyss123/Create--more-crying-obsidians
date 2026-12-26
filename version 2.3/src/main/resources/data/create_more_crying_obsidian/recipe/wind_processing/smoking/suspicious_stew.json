@@ -1,0 +1,12 @@
+{
+    "type": "create_more_crying_obsidian:wind_processing",
+    "ingredients": [
+    	{"item": "minecraft:brown_mushroom"},
+    	{"item": "minecraft:red_mushroom"},
+	{"tag": "c:flowers"},
+        { "fluid": "minecraft:water", "amount": 1000 }
+    ],
+    "fluid_results": [{ "fluid": "create_more_crying_obsidian:suspicious_stew", "amount": 1000}],
+    "wind_type": "create:smoking",
+    "processing_time": 300
+} 

@@ -1,0 +1,29 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 250,
+      "fluid": "create_more_crying_obsidian:suspicious_stew"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:suspicious_stew",
+      "components": {
+        "minecraft:suspicious_stew_effects": [
+          {
+            "id": "create_more_crying_obsidian:random_stew",
+            "duration": 1
+          }
+        ],
+        "minecraft:lore": [
+          "{\"text\":\"Random Effect\",\"color\":\"light_purple\",\"italic\":false}"
+        ]
+      }
+    }
+  ]
+}

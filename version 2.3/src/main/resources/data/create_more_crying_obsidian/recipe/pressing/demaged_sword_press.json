@@ -1,0 +1,13 @@
+{
+  "type": "create:pressing",
+  "ingredients": [
+    {
+      "item": "minecraft:iron_sword"
+    }
+  ],
+  "results": [
+    {
+      "id": "create_more_crying_obsidian:almost_broken_iron_sword"
+    }
+  ]
+}

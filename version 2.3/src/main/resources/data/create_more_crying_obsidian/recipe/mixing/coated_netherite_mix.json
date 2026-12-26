@@ -1,0 +1,44 @@
+{
+   "type":"create:mixing",
+   "heat_requirement": "superheated",
+   "ingredients":[
+      {
+         "item":"minecraft:netherite_ingot"
+      },
+      {
+         "item":"minecraft:gold_ingot"
+      },
+      {
+         "item":"minecraft:gold_ingot"
+      },
+      {
+         "item":"minecraft:gold_ingot"
+      },
+      {
+         "item":"minecraft:gold_ingot"
+      },
+      {
+         "item":"create_more_crying_obsidian:compacted_colorful_obsidian_dust"
+      },
+      {
+         "item":"create_more_crying_obsidian:compacted_colorful_obsidian_dust"
+      },
+      {
+         "item":"create_more_crying_obsidian:compacted_colorful_obsidian_dust"
+      },
+      {
+         "item":"create_more_crying_obsidian:compacted_colorful_obsidian_dust"
+      },
+
+      {
+        "type": "fluid_stack",
+	"amount": 1000,  
+	"fluid": "minecraft:lava"
+	}
+   ],
+   "results":[
+      {
+         "id":"create_more_crying_obsidian:obsidian_coated_netherite"
+      }
+   ]
+}

@@ -1,0 +1,42 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "category": "misc",
+  "key": {
+    "D": {
+      "item": "minecraft:diamond_block"
+    },
+    "M": {
+      "item": "create_more_crying_obsidian:multicryingobsidian"
+    },
+    "N": {
+      "item": "create_more_crying_obsidian:obsidian_coated_netherite"
+    },
+    "L": {
+      "item": "minecraft:lapis_block"
+    },
+    "E": {
+      "item": "minecraft:emerald_block"
+    },
+    "G": {
+      "item": "minecraft:gold_block"
+    },
+    "F": {
+      "item": "create_more_crying_obsidian:flying_core"
+    }
+  },
+  "pattern": [
+    "NMMMMMN",
+    "MEDDDEM",
+    "MDGLGDM",
+    "MDLFLDM",
+    "MDGLGDM",
+    "MEDDDEM",
+    "NMMMMMN"
+  ],
+  "result": {
+    "count": 1,
+    "id": "create_more_crying_obsidian:reinforced_colorful_crying_obsidian"
+  },
+  "show_notification": false
+}

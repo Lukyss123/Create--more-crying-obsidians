@@ -1,0 +1,104 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "minecraft:leather_chestplate"
+  },
+  "loops": 3,
+  "results": [
+    {
+      "id": "minecraft:elytra",
+      "chance": 75
+    },
+    {
+      "id": "create_more_crying_obsidian:flying_essence" ,
+      "chance": 25,
+      "count": 4
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        { 
+        	"item": "create_more_crying_obsidian:unfinished_elytra" 
+        },
+        { 
+        	"item": "minecraft:iron_sword" 
+        }
+      ],
+      "keep_held_item": true,
+      "results": [
+        { 
+        	"id": "create_more_crying_obsidian:unfinished_elytra" 
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        { 
+        	"item": "create_more_crying_obsidian:unfinished_elytra" 
+        },
+        { 
+        	"item": "minecraft:phantom_membrane" 
+        }
+      ],
+      "results": [
+        { 
+        	"id": "create_more_crying_obsidian:unfinished_elytra" 
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        { 
+        	"item": "create_more_crying_obsidian:unfinished_elytra" 
+        },
+        { 
+        	"item": "create_more_crying_obsidian:flying_essence" 
+        }
+      ],
+      "results": [
+        { 
+        	"id": "create_more_crying_obsidian:unfinished_elytra" 
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        { 
+        	"item": "create_more_crying_obsidian:unfinished_elytra" 
+        },
+        { 
+        	"item": "minecraft:leather" 
+        }
+      ],
+      "results": [
+        { 
+        	"id": "create_more_crying_obsidian:unfinished_elytra" 
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        { 
+        	"item": "create_more_crying_obsidian:unfinished_elytra" 
+        },
+        { 
+        	"item": "minecraft:leather" 
+        }
+      ],
+      "results": [
+        { 
+        	"id": "create_more_crying_obsidian:unfinished_elytra" 
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "create_more_crying_obsidian:unfinished_elytra"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "create_more_crying_obsidian:compacted_colorful_obsidian_dust"
+    },
+    {
+      "item": "create_more_crying_obsidian:colorful_obsidiandust"
+    },
+    {
+      "item": "create_more_crying_obsidian:compacted_colorful_obsidian_dust"
+    },
+    {
+      "item": "create_more_crying_obsidian:colorful_obsidiandust"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "create_more_crying_obsidian:colorful_obsidiandust"
+    },
+    {
+      "item": "create_more_crying_obsidian:compacted_colorful_obsidian_dust"
+    },
+    {
+      "item": "create_more_crying_obsidian:colorful_obsidiandust"
+    },
+    {
+      "item": "create_more_crying_obsidian:compacted_colorful_obsidian_dust"
+    }
+  ],
+  "result": {
+    "id": "create_more_crying_obsidian:obsidian_activator",
+    "count": 1
+  }
+}

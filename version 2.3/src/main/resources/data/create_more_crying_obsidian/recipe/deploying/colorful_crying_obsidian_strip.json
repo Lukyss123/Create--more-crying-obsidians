@@ -1,0 +1,18 @@
+{
+  "type":"create:deploying",
+  "ingredients":[
+     {
+        "item":"create_more_crying_obsidian:multicryingobsidian"
+     },
+     {
+        "tag":"create_more_crying_obsidian:can_destroy_any_obsidian"
+     }
+  ],
+  "keepHeldItem": true,
+  "results":[
+     {
+	"count": 16,
+        "id":"create_more_crying_obsidian:crackobsidian"
+     }
+  ]
+}

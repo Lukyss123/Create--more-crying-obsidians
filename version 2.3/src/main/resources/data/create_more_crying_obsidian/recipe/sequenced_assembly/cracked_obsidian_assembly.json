@@ -1,0 +1,58 @@
+{
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+        "item": "minecraft:obsidian"
+    		  },
+    "loops": 1,
+    "results": [
+        {
+            "id": "create_more_crying_obsidian:crackobsidian"
+        }
+   	       ],
+    "sequence": [
+        {
+            "type": "create:pressing",
+            "ingredients": [
+                {
+                    "item": "create_more_crying_obsidian:crackedobsidianpres"
+                }
+                           ],
+            "results": [
+                {
+                    "id": "create_more_crying_obsidian:crackedobsidianpres"
+                }
+           	       ]
+        },
+	{
+            "type": "create:pressing",
+            "ingredients": [
+                {
+                    "item": "create_more_crying_obsidian:crackedobsidianpres"
+                }
+                           ],
+            "results": [
+                {
+                    "id": "create_more_crying_obsidian:crackedobsidianpres"
+                }
+           	       ]
+        },
+	{
+            "type": "create:pressing",
+            "ingredients": [
+                {
+                    "item": "create_more_crying_obsidian:crackedobsidianpres"
+                }
+                           ],
+            "results": [
+                {
+                    "id": "create_more_crying_obsidian:crackedobsidianpres"
+                }
+           	       ]
+        }
+
+    		],
+    "transitional_item": {
+	"id": "create_more_crying_obsidian:crackedobsidianpres"
+			 }
+
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "create_more_crying_obsidian:obsidianubgrade"
+  },
+  "base": {
+    "item": "create:netherite_diving_boots"
+  },
+  "addition": {
+    "item": "create_more_crying_obsidian:obsidian_coated_netherite"
+  },
+  "result": {
+    "id": "create_more_crying_obsidian:obsidian_boots_boots"
+  }
+}

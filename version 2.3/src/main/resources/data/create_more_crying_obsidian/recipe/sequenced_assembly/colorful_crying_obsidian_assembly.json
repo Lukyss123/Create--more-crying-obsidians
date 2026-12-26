@@ -1,0 +1,272 @@
+{
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+        "item": "create_more_crying_obsidian:crackobsidian"
+    		  },
+    "loops": 1,
+    "results": [
+        {
+            "id": "create_more_crying_obsidian:multicryingobsidian"
+        }
+   	       ],
+    "sequence": [
+	{
+            "type": "create:deploying",
+            "ingredients": [
+                {
+                    "item": "create_more_crying_obsidian:crackobsidian"
+                },
+                   {
+                    "item": "create_more_crying_obsidian:whitecryingobsidian"
+                   }
+                 	   ],
+            "results": [
+                   {
+                    "id": "create_more_crying_obsidian:crackobsidian"
+                   }
+               	       ]
+        },
+	{
+            "type": "create:deploying",
+            "ingredients": [
+                {
+                    "item": "create_more_crying_obsidian:crackobsidian"
+                },
+                   {
+                    "item": "create_more_crying_obsidian:lightgreycryingobsidian"
+                   }
+                 	   ],
+            "results": [
+                   {
+                    "id": "create_more_crying_obsidian:crackobsidian"
+                   }
+               	       ]
+        },
+	{
+            "type": "create:deploying",
+            "ingredients": [
+                {
+                    "item": "create_more_crying_obsidian:crackobsidian"
+                },
+                   {
+                    "item": "create_more_crying_obsidian:greycryingobsidian"
+                   }
+                 	   ],
+            "results": [
+                   {
+                    "id": "create_more_crying_obsidian:crackobsidian"
+                   }
+               	       ]
+        },
+	{
+            "type": "create:deploying",
+            "ingredients": [
+                {
+                    "item": "create_more_crying_obsidian:crackobsidian"
+                },
+                   {
+                    "item": "create_more_crying_obsidian:browncryingobsidian"
+                   }
+                 	   ],
+            "results": [
+                   {
+                    "id": "create_more_crying_obsidian:crackobsidian"
+                   }
+               	       ]
+        },
+	{
+            "type": "create:deploying",
+            "ingredients": [
+                {
+                    "item": "create_more_crying_obsidian:crackobsidian"
+                },
+                   {
+                    "item": "create_more_crying_obsidian:redcryingobsidian"
+                   }
+                 	   ],
+            "results": [
+                   {
+                    "id": "create_more_crying_obsidian:crackobsidian"
+                   }
+               	       ]
+        },
+	{
+            "type": "create:deploying",
+            "ingredients": [
+                {
+                    "item": "create_more_crying_obsidian:crackobsidian"
+                },
+                   {
+                    "item": "create_more_crying_obsidian:orangecryingobsidian"
+                   }
+                 	   ],
+            "results": [
+                   {
+                    "id": "create_more_crying_obsidian:crackobsidian"
+                   }
+               	       ]
+        },
+	{
+            "type": "create:deploying",
+            "ingredients": [
+                {
+                    "item": "create_more_crying_obsidian:crackobsidian"
+                },
+                   {
+                    "item": "create_more_crying_obsidian:yellowcryingobsidian"
+                   }
+                 	   ],
+            "results": [
+                   {
+                    "id": "create_more_crying_obsidian:crackobsidian"
+                   }
+               	       ]
+        },
+	{
+            "type": "create:deploying",
+            "ingredients": [
+                {
+                    "item": "create_more_crying_obsidian:crackobsidian"
+                },
+                   {
+                    "item": "create_more_crying_obsidian:limecryingobsidian"
+                   }
+                 	   ],
+            "results": [
+                   {
+                    "id": "create_more_crying_obsidian:crackobsidian"
+                   }
+               	       ]
+        },
+	{
+            "type": "create:deploying",
+            "ingredients": [
+                {
+                    "item": "create_more_crying_obsidian:crackobsidian"
+                },
+                   {
+                    "item": "create_more_crying_obsidian:greencryingobsidian"
+                   }
+                 	   ],
+            "results": [
+                   {
+                    "id": "create_more_crying_obsidian:crackobsidian"
+                   }
+               	       ]
+        },
+	{
+            "type": "create:deploying",
+            "ingredients": [
+                {
+                    "item": "create_more_crying_obsidian:crackobsidian"
+                },
+                   {
+                    "item": "create_more_crying_obsidian:cyancryingobsidian"
+                   }
+                 	   ],
+            "results": [
+                   {
+                    "id": "create_more_crying_obsidian:crackobsidian"
+                   }
+               	       ]
+        },
+	{
+            "type": "create:deploying",
+            "ingredients": [
+                {
+                    "item": "create_more_crying_obsidian:crackobsidian"
+                },
+                   {
+                    "item": "create_more_crying_obsidian:lightbluecryingobsidian"
+                   }
+                 	   ],
+            "results": [
+                   {
+                    "id": "create_more_crying_obsidian:crackobsidian"
+                   }
+               	       ]
+        },
+	{
+            "type": "create:deploying",
+            "ingredients": [
+                {
+                    "item": "create_more_crying_obsidian:crackobsidian"
+                },
+                   {
+                    "item": "create_more_crying_obsidian:bluecryingobsidian"
+                   }
+                 	   ],
+            "results": [
+                   {
+                    "id": "create_more_crying_obsidian:crackobsidian"
+                   }
+               	       ]
+        },
+	{
+            "type": "create:deploying",
+            "ingredients": [
+                {
+                    "item": "create_more_crying_obsidian:crackobsidian"
+                },
+                   {
+                    "item": "minecraft:crying_obsidian"
+                   }
+                 	   ],
+            "results": [
+                   {
+                    "id": "create_more_crying_obsidian:crackobsidian"
+                   }
+               	       ]
+        },
+	{
+            "type": "create:deploying",
+            "ingredients": [
+                {
+                    "item": "create_more_crying_obsidian:crackobsidian"
+                },
+                   {
+                    "item": "create_more_crying_obsidian:magentacryingobsidian"
+                   }
+                 	   ],
+            "results": [
+                   {
+                    "id": "create_more_crying_obsidian:crackobsidian"
+                   }
+               	       ]
+        },
+	{
+            "type": "create:deploying",
+            "ingredients": [
+                {
+                    "item": "create_more_crying_obsidian:crackobsidian"
+                },
+                   {
+                    "item": "create_more_crying_obsidian:pinkcryingobsidian"
+                   }
+                 	   ],
+            "results": [
+                   {
+                    "id": "create_more_crying_obsidian:crackobsidian"
+                   }
+               	       ]
+        },
+
+        {
+            "type": "create:pressing",
+            "ingredients": [
+                {
+                    "item": "create_more_crying_obsidian:crackobsidian"
+                }
+                           ],
+            "results": [
+                   {
+                    "id": "create_more_crying_obsidian:crackobsidian"
+                   }
+               	       ]
+        }
+    		],
+    "transitional_item": {
+        "id": "create_more_crying_obsidian:crackobsidian"
+    			 }
+
+}

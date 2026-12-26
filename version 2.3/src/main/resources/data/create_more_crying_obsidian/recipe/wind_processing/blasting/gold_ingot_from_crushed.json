@@ -1,0 +1,23 @@
+{
+  "type": "create_more_crying_obsidian:wind_processing",
+  "ingredients": [
+    {
+      "item": "create:crushed_raw_gold"
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "id": "minecraft:gold_ingot"
+    },
+    {
+      "chance": 0.5,
+      "id": "minecraft:gold_ingot"
+    }
+  ],
+  "wind_type": "create:blasting",
+  "replaces": [
+    "create:blasting/gold_ingot_from_crushed"
+  ],
+  "processing_time": 150
+}

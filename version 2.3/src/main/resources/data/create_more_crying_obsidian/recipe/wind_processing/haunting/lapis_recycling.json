@@ -1,0 +1,26 @@
+{
+  "type": "create_more_crying_obsidian:wind_processing",
+  "ingredients": [
+    {
+      "tag": "c:gems/lapis"
+    }
+  ],
+  "results": [
+    {
+      "chance": 1,
+      "id": "minecraft:prismarine_shard"
+    },
+    {
+      "chance": 0.5,
+      "id": "minecraft:prismarine_shard"
+    },
+    {
+      "chance": 0.25,
+      "id": "minecraft:prismarine_crystals"
+    }
+  ],
+"wind_type": "create:haunting",
+  "replaces": [ "create:haunting/lapis_recycling" ],
+  "processing_time": 150
+
+}

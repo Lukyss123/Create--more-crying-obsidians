@@ -1,0 +1,22 @@
+{
+    "type": "create_more_crying_obsidian:wind_processing",
+    "ingredients": [
+        { 
+        	"fluid": "minecraft:water", 
+        	"amount": 250
+        },
+        {
+        	"item": "minecraft:ice",
+        	"consume_chance": 0.5
+        }
+        
+    ],
+    "fluid_results": [
+    	{ 
+    		"fluid": "create_more_crying_obsidian:powder_snow", 
+    		"amount": 250, 
+    		"chance": 1.0 
+    	}
+],
+    "processing_time": 600
+} 

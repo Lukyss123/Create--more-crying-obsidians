@@ -1,0 +1,18 @@
+{
+    "type": "create_more_crying_obsidian:wind_processing",
+    "ingredients": [
+        { 
+        	"fluid": "create_more_crying_obsidian:powder_snow", 
+        	"amount": 250
+        }
+    ],
+    "fluid_results": [
+    	{ 
+    		"fluid": "minecraft:water", 
+    		"amount": 250, 
+    		"chance": 1.0 
+    	}
+],
+    "wind_type": "create:smoking",
+    "processing_time": 200
+} 

@@ -1,0 +1,50 @@
+{
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+        "item": "minecraft:shield"
+    		  },
+    "loops": 9,
+    "results": [
+        {
+            "id": "create_more_crying_obsidian:heavy_shield"
+        }
+   	       ],
+    "sequence": [
+{
+            "type": "create:deploying",
+            "ingredients": [
+                {
+                    "item": "minecraft:shield"
+                },
+                   {
+                    "item": "minecraft:iron_block"
+                   }
+                 	   ],
+            "results": [
+                   {
+                    "id": "minecraft:shield"
+                   }
+               	       ]
+        },
+
+        	{
+            "type": "create:pressing",
+            "ingredients": [
+                {
+                    "item": "minecraft:shield"
+                }
+                           ],
+            "results": [
+                {
+                    "id": "minecraft:shield"
+                }
+           	       ]
+        }
+
+
+    		],
+    "transitional_item": {
+	"id": "minecraft:shield"
+			 }
+
+}

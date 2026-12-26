@@ -1,0 +1,22 @@
+{
+  "type":"create:deploying",
+  "ingredients":[
+     {
+        "item":"create_more_crying_obsidian:reinforced_gray_crying_obsidian"
+     },
+     {
+        "tag":"create_more_crying_obsidian:can_destroy_any_obsidian"
+     }
+  ],
+  "keepHeldItem": true,
+  "results":[
+     {
+        "id":"create_more_crying_obsidian:crackobsidian"
+     },
+     {
+	"chance":0.125,
+        "id":"minecraft:netherite_ingot"
+     }
+
+  ]
+}

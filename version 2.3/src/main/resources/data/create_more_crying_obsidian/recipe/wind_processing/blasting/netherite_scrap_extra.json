@@ -1,0 +1,35 @@
+{
+  "type": "create_more_crying_obsidian:wind_processing",
+  "ingredients": [
+    {
+      "item": "minecraft:ancient_debris"
+    },
+    {
+      "item": "minecraft:gold_ingot",
+      "count": 4
+    },
+    {
+      "item": "minecraft:netherrack",
+      "count": 8
+    },
+    { 
+      "fluid": "minecraft:lava", 
+      "amount": 500 
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "id": "minecraft:netherite_scrap"
+    },
+    {
+      "chance": 0.25,
+      "id": "minecraft:netherite_scrap"
+    }
+  ],
+  "wind_type": "create:blasting",
+  "replaces": [
+    "minecraft:netherite_scrap_from_blasting"
+  ],
+  "processing_time": 600
+}

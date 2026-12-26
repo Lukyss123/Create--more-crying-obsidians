@@ -1,0 +1,52 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "create:andesite_casing"
+    },
+    "I": {
+      "item": "minecraft:iron_trapdoor"
+    },
+    "P": {
+      "item": "create:propeller"
+    },
+    "N": {
+      "item": "create:nozzle"
+    },
+    "S": {
+      "item": "create:shaft"
+    },
+    "G": {
+      "item": "create:gearbox"
+    },
+    "H": {
+      "item": "create:smart_chute"
+    },
+    "V": {
+      "item": "create:item_vault"
+    },
+    "F": {
+      "item": "create:fluid_pipe"
+    },
+    "T": {
+      "item": "create:fluid_tank"
+    },
+    "E": {
+      "item": "create:electron_tube"
+    }
+  },
+  "pattern": [
+    "CCHCC",
+    "CEVPI",
+    "FTNPI",
+    "CEGPI",
+    "CCSCC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "create_more_crying_obsidian:wind_chamber"
+  },
+  "show_notification": false
+}

@@ -1,0 +1,22 @@
+{
+  "type": "create_more_crying_obsidian:wind_processing",
+  "ingredients": [
+    {
+      "item": "minecraft:soul_sand"
+    }
+  ],
+  "results": [
+    {
+      "chance": 0.25,
+      "count": 4,
+      "id": "minecraft:quartz"
+    },
+    {
+      "chance": 0.04,
+      "id": "minecraft:gold_nugget"
+    }
+  ],
+"wind_type": "create:splashing",
+  "replaces": [ "create:splashing/soul_sand" ],
+  "processing_time": 150
+}

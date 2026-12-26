@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "type": "create_more_crying_obsidian:wind_processing",
+  "ingredients": [
+    {
+      "item": "create:crushed_raw_tin"
+    }
+  ],
+  "results": [
+    {
+      "count": 10,
+      "id": "mekanism:nugget_tin"
+    }
+  ],
+"wind_type": "create:splashing",
+  "replaces": [ "create:splashing/mekanism/crushed_raw_tin" ],
+  "processing_time": 150
+}

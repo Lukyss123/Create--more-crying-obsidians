@@ -1,0 +1,18 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "minecraft:bucket"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 250,
+      "fluid": "create_more_crying_obsidian:mushroom_stew"
+    }
+  ],
+  "results": [
+    {
+      "id": "create_more_crying_obsidian:bucket_of_mushroom_stew_14"
+    }
+  ]
+}

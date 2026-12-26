@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "aca"
+  ],
+  "key": {
+    "a": {
+      "item": "create_more_crying_obsidian:compacted_colorful_obsidian_dust"
+    },
+    "b": {
+      "item": "minecraft:netherite_upgrade_smithing_template"
+    },
+    "c": {
+      "item": "create_more_crying_obsidian:colorful_obsidiandust"
+    },
+    "d": {
+      "item": "create_more_crying_obsidian:reinforced_obsidian"
+    }
+  },
+  "result": {
+    "id": "create_more_crying_obsidian:obsidianubgrade",
+    "count": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:obsidian"
+    },
+    "b": {
+      "item": "minecraft:diamond"
+    },
+    "c": {
+      "item": "create_more_crying_obsidian:compacted_colorful_obsidian_dust"
+    }
+  },
+  "result": {
+    "id": "create_more_crying_obsidian:obsidian_core",
+    "count": 1
+  }
+}

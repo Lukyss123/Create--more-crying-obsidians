@@ -1,0 +1,17 @@
+{
+  "type": "create:emptying",
+  "ingredients": [
+    {
+      "item": "create_more_crying_obsidian:bucket_of_suspicious_stew_12"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:bucket"
+    },
+    {
+      "amount": 500,
+      "id": "create_more_crying_obsidian:suspicious_stew"
+    }
+  ]
+}

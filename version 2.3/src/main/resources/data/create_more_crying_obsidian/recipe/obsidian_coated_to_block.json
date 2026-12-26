@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "create_more_crying_obsidian:obsidian_coated_netherite"
+    }
+  },
+  "result": {
+    "id": "create_more_crying_obsidian:obsidian_coated_netherite_block",
+    "count": 1
+  }
+}

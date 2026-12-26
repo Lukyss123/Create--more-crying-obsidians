@@ -1,0 +1,38 @@
+{
+  "type": "create:compacting",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "create_more_crying_obsidian:colorful_obsidiandust"
+    },
+    {
+      "item": "create_more_crying_obsidian:colorful_obsidiandust"
+    },
+    {
+      "item": "create_more_crying_obsidian:colorful_obsidiandust"
+    },
+    {
+      "item": "create_more_crying_obsidian:colorful_obsidiandust"
+    },
+    {
+      "item": "create_more_crying_obsidian:colorful_obsidiandust"
+    },
+    {
+      "item": "create_more_crying_obsidian:colorful_obsidiandust"
+    },
+    {
+      "item": "create_more_crying_obsidian:colorful_obsidiandust"
+    },
+    {
+      "item": "create_more_crying_obsidian:colorful_obsidiandust"
+    },
+    {
+      "item": "create_more_crying_obsidian:colorful_obsidiandust"
+    }
+  ],
+  "results": [
+    {
+      "id": "create_more_crying_obsidian:compacted_colorful_obsidian_dust"
+    }
+  ]
+}

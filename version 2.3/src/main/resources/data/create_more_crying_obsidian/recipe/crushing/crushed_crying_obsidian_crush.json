@@ -1,0 +1,19 @@
+{
+    "type":"create:crushing",
+    "ingredients":[
+       {
+          "item":"create_more_crying_obsidian:crackobsidian"
+       }
+    ],
+    "processingTime":400,
+    "results":[
+       {
+	"count": 2,
+          "id":"create:powdered_obsidian"
+       },
+       {
+          "chance":0.25,
+          "id":"create:powdered_obsidian"
+       }
+    ]
+ }

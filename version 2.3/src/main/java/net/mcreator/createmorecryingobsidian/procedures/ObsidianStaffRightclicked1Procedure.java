@@ -1,5 +1,6 @@
 package net.mcreator.createmorecryingobsidian.procedures;
 
+import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.level.block.state.properties.Property;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.BlockState;
@@ -39,7 +40,7 @@ public class ObsidianStaffRightclicked1Procedure {
 			found = false;
 			if ((ObsidianStaffRightclickedProcedure.execute(entity)).equals("north")) {
 				sz = z;
-				for (int index28 = 0; index28 < 36; index28++) {
+				for (int index216 = 0; index216 < 36; index216++) {
 					if ((world.getBlockState(BlockPos.containing(x + -1, y + -1, sz))).getBlock() == Blocks.LAVA && (getPropertyByName((world.getBlockState(BlockPos.containing(x + -1, y + -1, sz))), "level") instanceof IntegerProperty _getip7
 							? (world.getBlockState(BlockPos.containing(x + -1, y + -1, sz))).getValue(_getip7)
 							: -1) == 0) {
@@ -62,7 +63,7 @@ public class ObsidianStaffRightclicked1Procedure {
 			} else if ((ObsidianStaffRightclickedProcedure.execute(entity)).equals("northeast")) {
 				sx = x + 1;
 				sz = z;
-				for (int index29 = 0; index29 < 26; index29++) {
+				for (int index217 = 0; index217 < 26; index217++) {
 					if ((world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getBlock() == Blocks.LAVA
 							&& (getPropertyByName((world.getBlockState(BlockPos.containing(sx, y + -1, sz))), "level") instanceof IntegerProperty _getip22 ? (world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getValue(_getip22) : -1) == 0) {
 						world.setBlock(BlockPos.containing(sx, y + -1, sz), CreateMoreCryingObsidianModBlocks.CRACKEDOBSIDIANSTAGE_1.get().defaultBlockState(), 3);
@@ -73,7 +74,7 @@ public class ObsidianStaffRightclicked1Procedure {
 				}
 				sx = x + 2;
 				sz = z;
-				for (int index30 = 0; index30 < 26; index30++) {
+				for (int index218 = 0; index218 < 26; index218++) {
 					if ((world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getBlock() == Blocks.LAVA
 							&& (getPropertyByName((world.getBlockState(BlockPos.containing(sx, y + -1, sz))), "level") instanceof IntegerProperty _getip27 ? (world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getValue(_getip27) : -1) == 0) {
 						world.setBlock(BlockPos.containing(sx, y + -1, sz), CreateMoreCryingObsidianModBlocks.CRACKEDOBSIDIANSTAGE_1.get().defaultBlockState(), 3);
@@ -84,7 +85,7 @@ public class ObsidianStaffRightclicked1Procedure {
 				}
 				sx = x;
 				sz = z;
-				for (int index31 = 0; index31 < 27; index31++) {
+				for (int index219 = 0; index219 < 27; index219++) {
 					if ((world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getBlock() == Blocks.LAVA
 							&& (getPropertyByName((world.getBlockState(BlockPos.containing(sx, y + -1, sz))), "level") instanceof IntegerProperty _getip32 ? (world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getValue(_getip32) : -1) == 0) {
 						world.setBlock(BlockPos.containing(sx, y + -1, sz), CreateMoreCryingObsidianModBlocks.CRACKEDOBSIDIANSTAGE_1.get().defaultBlockState(), 3);
@@ -95,7 +96,7 @@ public class ObsidianStaffRightclicked1Procedure {
 				}
 				sx = x;
 				sz = z - 1;
-				for (int index32 = 0; index32 < 26; index32++) {
+				for (int index220 = 0; index220 < 26; index220++) {
 					if ((world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getBlock() == Blocks.LAVA
 							&& (getPropertyByName((world.getBlockState(BlockPos.containing(sx, y + -1, sz))), "level") instanceof IntegerProperty _getip37 ? (world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getValue(_getip37) : -1) == 0) {
 						world.setBlock(BlockPos.containing(sx, y + -1, sz), CreateMoreCryingObsidianModBlocks.CRACKEDOBSIDIANSTAGE_1.get().defaultBlockState(), 3);
@@ -106,7 +107,7 @@ public class ObsidianStaffRightclicked1Procedure {
 				}
 				sx = x;
 				sz = z - 2;
-				for (int index33 = 0; index33 < 26; index33++) {
+				for (int index221 = 0; index221 < 26; index221++) {
 					if ((world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getBlock() == Blocks.LAVA
 							&& (getPropertyByName((world.getBlockState(BlockPos.containing(sx, y + -1, sz))), "level") instanceof IntegerProperty _getip42 ? (world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getValue(_getip42) : -1) == 0) {
 						world.setBlock(BlockPos.containing(sx, y + -1, sz), CreateMoreCryingObsidianModBlocks.CRACKEDOBSIDIANSTAGE_1.get().defaultBlockState(), 3);
@@ -117,7 +118,7 @@ public class ObsidianStaffRightclicked1Procedure {
 				}
 			} else if ((ObsidianStaffRightclickedProcedure.execute(entity)).equals("east")) {
 				sx = x;
-				for (int index34 = 0; index34 < 36; index34++) {
+				for (int index222 = 0; index222 < 36; index222++) {
 					if ((world.getBlockState(BlockPos.containing(sx, y + -1, z + -1))).getBlock() == Blocks.LAVA && (getPropertyByName((world.getBlockState(BlockPos.containing(sx, y + -1, z + -1))), "level") instanceof IntegerProperty _getip47
 							? (world.getBlockState(BlockPos.containing(sx, y + -1, z + -1))).getValue(_getip47)
 							: -1) == 0) {
@@ -140,7 +141,7 @@ public class ObsidianStaffRightclicked1Procedure {
 			} else if ((ObsidianStaffRightclickedProcedure.execute(entity)).equals("southeast")) {
 				sx = x + 1;
 				sz = z;
-				for (int index35 = 0; index35 < 26; index35++) {
+				for (int index223 = 0; index223 < 26; index223++) {
 					if ((world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getBlock() == Blocks.LAVA
 							&& (getPropertyByName((world.getBlockState(BlockPos.containing(sx, y + -1, sz))), "level") instanceof IntegerProperty _getip62 ? (world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getValue(_getip62) : -1) == 0) {
 						world.setBlock(BlockPos.containing(sx, y + -1, sz), CreateMoreCryingObsidianModBlocks.CRACKEDOBSIDIANSTAGE_1.get().defaultBlockState(), 3);
@@ -151,7 +152,7 @@ public class ObsidianStaffRightclicked1Procedure {
 				}
 				sx = x + 2;
 				sz = z;
-				for (int index36 = 0; index36 < 26; index36++) {
+				for (int index224 = 0; index224 < 26; index224++) {
 					if ((world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getBlock() == Blocks.LAVA
 							&& (getPropertyByName((world.getBlockState(BlockPos.containing(sx, y + -1, sz))), "level") instanceof IntegerProperty _getip67 ? (world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getValue(_getip67) : -1) == 0) {
 						world.setBlock(BlockPos.containing(sx, y + -1, sz), CreateMoreCryingObsidianModBlocks.CRACKEDOBSIDIANSTAGE_1.get().defaultBlockState(), 3);
@@ -162,7 +163,7 @@ public class ObsidianStaffRightclicked1Procedure {
 				}
 				sx = x;
 				sz = z;
-				for (int index37 = 0; index37 < 27; index37++) {
+				for (int index225 = 0; index225 < 27; index225++) {
 					if ((world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getBlock() == Blocks.LAVA
 							&& (getPropertyByName((world.getBlockState(BlockPos.containing(sx, y + -1, sz))), "level") instanceof IntegerProperty _getip72 ? (world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getValue(_getip72) : -1) == 0) {
 						world.setBlock(BlockPos.containing(sx, y + -1, sz), CreateMoreCryingObsidianModBlocks.CRACKEDOBSIDIANSTAGE_1.get().defaultBlockState(), 3);
@@ -173,7 +174,7 @@ public class ObsidianStaffRightclicked1Procedure {
 				}
 				sx = x;
 				sz = z + 1;
-				for (int index38 = 0; index38 < 26; index38++) {
+				for (int index226 = 0; index226 < 26; index226++) {
 					if ((world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getBlock() == Blocks.LAVA
 							&& (getPropertyByName((world.getBlockState(BlockPos.containing(sx, y + -1, sz))), "level") instanceof IntegerProperty _getip77 ? (world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getValue(_getip77) : -1) == 0) {
 						world.setBlock(BlockPos.containing(sx, y + -1, sz), CreateMoreCryingObsidianModBlocks.CRACKEDOBSIDIANSTAGE_1.get().defaultBlockState(), 3);
@@ -184,7 +185,7 @@ public class ObsidianStaffRightclicked1Procedure {
 				}
 				sx = x;
 				sz = z + 2;
-				for (int index39 = 0; index39 < 26; index39++) {
+				for (int index227 = 0; index227 < 26; index227++) {
 					if ((world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getBlock() == Blocks.LAVA
 							&& (getPropertyByName((world.getBlockState(BlockPos.containing(sx, y + -1, sz))), "level") instanceof IntegerProperty _getip82 ? (world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getValue(_getip82) : -1) == 0) {
 						world.setBlock(BlockPos.containing(sx, y + -1, sz), CreateMoreCryingObsidianModBlocks.CRACKEDOBSIDIANSTAGE_1.get().defaultBlockState(), 3);
@@ -195,7 +196,7 @@ public class ObsidianStaffRightclicked1Procedure {
 				}
 			} else if ((ObsidianStaffRightclickedProcedure.execute(entity)).equals("south")) {
 				sz = z;
-				for (int index40 = 0; index40 < 36; index40++) {
+				for (int index228 = 0; index228 < 36; index228++) {
 					if ((world.getBlockState(BlockPos.containing(x + -1, y + -1, sz))).getBlock() == Blocks.LAVA && (getPropertyByName((world.getBlockState(BlockPos.containing(x + -1, y + -1, sz))), "level") instanceof IntegerProperty _getip87
 							? (world.getBlockState(BlockPos.containing(x + -1, y + -1, sz))).getValue(_getip87)
 							: -1) == 0) {
@@ -218,7 +219,7 @@ public class ObsidianStaffRightclicked1Procedure {
 			} else if ((ObsidianStaffRightclickedProcedure.execute(entity)).equals("southwest")) {
 				sx = x - 1;
 				sz = z;
-				for (int index41 = 0; index41 < 26; index41++) {
+				for (int index229 = 0; index229 < 26; index229++) {
 					if ((world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getBlock() == Blocks.LAVA
 							&& (getPropertyByName((world.getBlockState(BlockPos.containing(sx, y + -1, sz))), "level") instanceof IntegerProperty _getip102 ? (world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getValue(_getip102) : -1) == 0) {
 						world.setBlock(BlockPos.containing(sx, y + -1, sz), CreateMoreCryingObsidianModBlocks.CRACKEDOBSIDIANSTAGE_1.get().defaultBlockState(), 3);
@@ -229,7 +230,7 @@ public class ObsidianStaffRightclicked1Procedure {
 				}
 				sx = x - 2;
 				sz = z;
-				for (int index42 = 0; index42 < 26; index42++) {
+				for (int index230 = 0; index230 < 26; index230++) {
 					if ((world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getBlock() == Blocks.LAVA
 							&& (getPropertyByName((world.getBlockState(BlockPos.containing(sx, y + -1, sz))), "level") instanceof IntegerProperty _getip107 ? (world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getValue(_getip107) : -1) == 0) {
 						world.setBlock(BlockPos.containing(sx, y + -1, sz), CreateMoreCryingObsidianModBlocks.CRACKEDOBSIDIANSTAGE_1.get().defaultBlockState(), 3);
@@ -240,7 +241,7 @@ public class ObsidianStaffRightclicked1Procedure {
 				}
 				sx = x;
 				sz = z;
-				for (int index43 = 0; index43 < 27; index43++) {
+				for (int index231 = 0; index231 < 27; index231++) {
 					if ((world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getBlock() == Blocks.LAVA
 							&& (getPropertyByName((world.getBlockState(BlockPos.containing(sx, y + -1, sz))), "level") instanceof IntegerProperty _getip112 ? (world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getValue(_getip112) : -1) == 0) {
 						world.setBlock(BlockPos.containing(sx, y + -1, sz), CreateMoreCryingObsidianModBlocks.CRACKEDOBSIDIANSTAGE_1.get().defaultBlockState(), 3);
@@ -251,7 +252,7 @@ public class ObsidianStaffRightclicked1Procedure {
 				}
 				sx = x;
 				sz = z + 1;
-				for (int index44 = 0; index44 < 26; index44++) {
+				for (int index232 = 0; index232 < 26; index232++) {
 					if ((world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getBlock() == Blocks.LAVA
 							&& (getPropertyByName((world.getBlockState(BlockPos.containing(sx, y + -1, sz))), "level") instanceof IntegerProperty _getip117 ? (world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getValue(_getip117) : -1) == 0) {
 						world.setBlock(BlockPos.containing(sx, y + -1, sz), CreateMoreCryingObsidianModBlocks.CRACKEDOBSIDIANSTAGE_1.get().defaultBlockState(), 3);
@@ -262,7 +263,7 @@ public class ObsidianStaffRightclicked1Procedure {
 				}
 				sx = x;
 				sz = z + 2;
-				for (int index45 = 0; index45 < 26; index45++) {
+				for (int index233 = 0; index233 < 26; index233++) {
 					if ((world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getBlock() == Blocks.LAVA
 							&& (getPropertyByName((world.getBlockState(BlockPos.containing(sx, y + -1, sz))), "level") instanceof IntegerProperty _getip122 ? (world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getValue(_getip122) : -1) == 0) {
 						world.setBlock(BlockPos.containing(sx, y + -1, sz), CreateMoreCryingObsidianModBlocks.CRACKEDOBSIDIANSTAGE_1.get().defaultBlockState(), 3);
@@ -273,7 +274,7 @@ public class ObsidianStaffRightclicked1Procedure {
 				}
 			} else if ((ObsidianStaffRightclickedProcedure.execute(entity)).equals("west")) {
 				sx = x;
-				for (int index46 = 0; index46 < 36; index46++) {
+				for (int index234 = 0; index234 < 36; index234++) {
 					if ((world.getBlockState(BlockPos.containing(sx, y + -1, z + -1))).getBlock() == Blocks.LAVA && (getPropertyByName((world.getBlockState(BlockPos.containing(sx, y + -1, z + -1))), "level") instanceof IntegerProperty _getip127
 							? (world.getBlockState(BlockPos.containing(sx, y + -1, z + -1))).getValue(_getip127)
 							: -1) == 0) {
@@ -296,7 +297,7 @@ public class ObsidianStaffRightclicked1Procedure {
 			} else if ((ObsidianStaffRightclickedProcedure.execute(entity)).equals("northwest")) {
 				sx = x - 1;
 				sz = z;
-				for (int index47 = 0; index47 < 26; index47++) {
+				for (int index235 = 0; index235 < 26; index235++) {
 					if ((world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getBlock() == Blocks.LAVA
 							&& (getPropertyByName((world.getBlockState(BlockPos.containing(sx, y + -1, sz))), "level") instanceof IntegerProperty _getip142 ? (world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getValue(_getip142) : -1) == 0) {
 						world.setBlock(BlockPos.containing(sx, y + -1, sz), CreateMoreCryingObsidianModBlocks.CRACKEDOBSIDIANSTAGE_1.get().defaultBlockState(), 3);
@@ -307,7 +308,7 @@ public class ObsidianStaffRightclicked1Procedure {
 				}
 				sx = x - 2;
 				sz = z;
-				for (int index48 = 0; index48 < 26; index48++) {
+				for (int index236 = 0; index236 < 26; index236++) {
 					if ((world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getBlock() == Blocks.LAVA
 							&& (getPropertyByName((world.getBlockState(BlockPos.containing(sx, y + -1, sz))), "level") instanceof IntegerProperty _getip147 ? (world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getValue(_getip147) : -1) == 0) {
 						world.setBlock(BlockPos.containing(sx, y + -1, sz), CreateMoreCryingObsidianModBlocks.CRACKEDOBSIDIANSTAGE_1.get().defaultBlockState(), 3);
@@ -318,7 +319,7 @@ public class ObsidianStaffRightclicked1Procedure {
 				}
 				sx = x;
 				sz = z;
-				for (int index49 = 0; index49 < 27; index49++) {
+				for (int index237 = 0; index237 < 27; index237++) {
 					if ((world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getBlock() == Blocks.LAVA
 							&& (getPropertyByName((world.getBlockState(BlockPos.containing(sx, y + -1, sz))), "level") instanceof IntegerProperty _getip152 ? (world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getValue(_getip152) : -1) == 0) {
 						world.setBlock(BlockPos.containing(sx, y + -1, sz), CreateMoreCryingObsidianModBlocks.CRACKEDOBSIDIANSTAGE_1.get().defaultBlockState(), 3);
@@ -329,7 +330,7 @@ public class ObsidianStaffRightclicked1Procedure {
 				}
 				sx = x;
 				sz = z - 1;
-				for (int index50 = 0; index50 < 26; index50++) {
+				for (int index238 = 0; index238 < 26; index238++) {
 					if ((world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getBlock() == Blocks.LAVA
 							&& (getPropertyByName((world.getBlockState(BlockPos.containing(sx, y + -1, sz))), "level") instanceof IntegerProperty _getip157 ? (world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getValue(_getip157) : -1) == 0) {
 						world.setBlock(BlockPos.containing(sx, y + -1, sz), CreateMoreCryingObsidianModBlocks.CRACKEDOBSIDIANSTAGE_1.get().defaultBlockState(), 3);
@@ -340,7 +341,7 @@ public class ObsidianStaffRightclicked1Procedure {
 				}
 				sx = x;
 				sz = z - 2;
-				for (int index51 = 0; index51 < 26; index51++) {
+				for (int index239 = 0; index239 < 26; index239++) {
 					if ((world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getBlock() == Blocks.LAVA
 							&& (getPropertyByName((world.getBlockState(BlockPos.containing(sx, y + -1, sz))), "level") instanceof IntegerProperty _getip162 ? (world.getBlockState(BlockPos.containing(sx, y + -1, sz))).getValue(_getip162) : -1) == 0) {
 						world.setBlock(BlockPos.containing(sx, y + -1, sz), CreateMoreCryingObsidianModBlocks.CRACKEDOBSIDIANSTAGE_1.get().defaultBlockState(), 3);
@@ -369,6 +370,7 @@ public class ObsidianStaffRightclicked1Procedure {
 		if (entity.isInLava()) {
 			if ((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.LAVA
 					&& (getPropertyByName((world.getBlockState(BlockPos.containing(x, y, z))), "level") instanceof IntegerProperty _getip172 ? (world.getBlockState(BlockPos.containing(x, y, z))).getValue(_getip172) : -1) == 0) {
+				entity.setDeltaMovement(new Vec3(0, 1, 0));
 				world.setBlock(BlockPos.containing(x, y, z), CreateMoreCryingObsidianModBlocks.CRACKEDOBSIDIANSTAGE_1.get().defaultBlockState(), 3);
 				if (world instanceof ServerLevel _level) {
 					itemstack.hurtAndBreak(1, _level, null, _stkprov -> {

@@ -1,0 +1,26 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:diamond"
+    },
+    "B": {
+      "item": "create_more_crying_obsidian:lightbluecryingobsidian"
+    },
+    "C": {
+      "item": "create_more_crying_obsidian:obsidian_coated_netherite"
+    }
+  },
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "create_more_crying_obsidian:reinforced_light_blue_crying_obsidian"
+  },
+  "show_notification": false
+}

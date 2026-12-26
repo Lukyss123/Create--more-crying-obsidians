@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "acd",
+    "bbb",
+    "efg"
+  ],
+  "key": {
+    "a": 	{
+      "tag": "create_more_crying_obsidian:crying_obsidian"
+    		},
+    "b": 	{
+      "item": "minecraft:glowstone"
+    		},
+	"c": 	{
+      "tag": "create_more_crying_obsidian:crying_obsidian"
+    		},
+	"d": 	{
+      "tag": "create_more_crying_obsidian:crying_obsidian"
+    		},
+	"e": 	{
+      "tag": "create_more_crying_obsidian:crying_obsidian"
+    		},
+	"f": 	{
+      "tag": "create_more_crying_obsidian:crying_obsidian"
+    		},
+	"g": 	{
+      "tag": "create_more_crying_obsidian:crying_obsidian"
+    		}
+    	 },
+  "result": {
+    "id": "minecraft:respawn_anchor",
+    "count": 1
+  }
+}

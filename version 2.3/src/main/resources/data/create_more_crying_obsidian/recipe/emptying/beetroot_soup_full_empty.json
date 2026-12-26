@@ -1,0 +1,17 @@
+{
+  "type": "create:emptying",
+  "ingredients": [
+    {
+      "item": "create_more_crying_obsidian:bucket_of_beetroot_soup"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:bucket"
+    },
+    {
+      "amount": 1000,
+      "id": "create_more_crying_obsidian:beetroot_soup"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+   "type":"create:mixing",
+   "heat_requirement": "none",
+   "ingredients":[
+      {
+         "item":"create_more_crying_obsidian:crackobsidian"
+      },
+      {
+         "item":"minecraft:light_gray_dye"
+      },
+      {
+        "type": "fluid_stack",
+	"amount": 500,  
+	"fluid": "minecraft:water"
+	}
+   ],
+   "results":[
+      {
+         "id":"create_more_crying_obsidian:lightgreycryingobsidian"
+      }
+   ]
+}

@@ -10,11 +10,16 @@ import net.createmod.ponder.api.scene.SceneBuildingUtil;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.nbt.FloatTag;
+import net.minecraft.nbt.ListTag;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.npc.Villager;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.Vec3;
@@ -43,6 +48,39 @@ public class ReinforcedObsidiansScenes {
             return ItemStack.EMPTY;
         }
         return new ItemStack(BuiltInRegistries.ITEM.get(key));
+    }
+
+    /**
+     * Tenká dlaždice (Block Display zploštělý na 1/16) s texturou daného bloku, položená na pozici pos
+     * (její rohová souřadnice). Při side = true se blok před zploštěním otočí o 90°, takže nahoře
+     * je vidět jeho severní strana (u balíku sena bok místo konce).
+     */
+    private static Entity overlayDisplay(Level level, Vec3 pos, String blockId, boolean side) {
+        Entity display = EntityType.BLOCK_DISPLAY.create(level);
+
+        CompoundTag tag = new CompoundTag();
+
+        CompoundTag blockState = new CompoundTag();
+        blockState.putString("Name", blockId);
+        tag.put("block_state", blockState);
+
+        CompoundTag transformation = new CompoundTag();
+        transformation.put("translation", side ? floats(0f, 0.0625f, 0f) : floats(0f, 0f, 0f));
+        transformation.put("scale", floats(1f, 0.0625f, 1f));
+        transformation.put("left_rotation", floats(0f, 0f, 0f, 1f));
+        transformation.put("right_rotation", side ? floats(0.70710678f, 0f, 0f, 0.70710678f) : floats(0f, 0f, 0f, 1f));
+        tag.put("transformation", transformation);
+
+        display.load(tag);
+        display.setPos(pos.x, pos.y, pos.z);
+        return display;
+    }
+
+    private static ListTag floats(float... values) {
+        ListTag list = new ListTag();
+        for (float v : values)
+            list.add(FloatTag.valueOf(v));
+        return list;
     }
 
     private static void activate(CreateSceneBuilder scene, SceneBuildingUtil util, BlockPos block, String waiting, String activated,
@@ -308,5 +346,107 @@ public class ReinforcedObsidiansScenes {
             .placeNearTarget()
             .pointAt(top);
         scene.idle(80);
+    }
+
+    /**
+     * Camouflage scéna. V Ponderu se textura "falšuje": na vrch bloku se položí tenká dlaždice
+     * (Block Display zploštělý na 1/16) s texturou vybraného bloku.
+     * Používá schéma ponder_reinforced_obsidians.nbt (colorful obsidian na (1,1,1)).
+     */
+    public static void camouflage(SceneBuilder builder, SceneBuildingUtil util) {
+        CreateSceneBuilder scene = new CreateSceneBuilder(builder);
+
+        scene.title("reinforced_obsidian_camouflage", "Camouflaging Reinforced Blocks");
+        scene.configureBasePlate(0, 0, 3);
+
+        BlockPos shaft = util.grid().at(1, 0, 1);
+        BlockPos block = util.grid().at(1, 1, 1);
+        Vec3 top = util.vector().topOf(block);
+        Vec3 overlayPos = new Vec3(1, 2, 1); // rohová souřadnice vrchu bloku
+        ItemStack camouflageItem = item("reinforced_obsidian_camouflage");
+        ItemStack wrench = new ItemStack(BuiltInRegistries.ITEM.get(
+            ResourceLocation.fromNamespaceAndPath("create", "wrench")));
+
+        scene.world().showSection(util.select().layer(0), Direction.UP);
+        scene.idle(5);
+        scene.world().showSection(util.select().position(1, 1, 1), Direction.DOWN);
+        scene.idle(15);
+
+        scene.world().setKineticSpeed(util.select().fromTo(1, 0, 1, 1, 1, 1), 64);
+        scene.effects().rotationSpeedIndicator(shaft);
+        scene.idle(20);
+
+        scene.overlay().showText(70)
+            .text("Reinforced blocks can wear the top of another block as a disguise.")
+            .attachKeyFrame()
+            .placeNearTarget()
+            .pointAt(top);
+        scene.idle(80);
+
+        // 1) odemknutí itemem (bez vizuální změny)
+        scene.overlay().showControls(top, Pointing.DOWN, 70)
+            .rightClick()
+            .withItem(camouflageItem);
+        scene.overlay().showText(140)
+            .text("First, right-click the block with a Reinforced Camouflage. It is used up and the block can be customized from then on.")
+            .attachKeyFrame()
+            .placeNearTarget()
+            .pointAt(top);
+        scene.idle(150);
+
+        // 2) nasazení bloku: diamantový blok
+        scene.overlay().showControls(top, Pointing.DOWN, 70)
+            .rightClick()
+            .withItem(new ItemStack(Items.DIAMOND_BLOCK));
+        scene.idle(20);
+        var diamondTile = scene.world().createEntity(level -> overlayDisplay(level, overlayPos, "minecraft:diamond_block", false));
+        scene.overlay().showText(130)
+            .text("Then right-click the top with any block. Its texture is placed on top and the block is stored inside.")
+            .attachKeyFrame()
+            .placeNearTarget()
+            .pointAt(top);
+        scene.idle(140);
+
+        // 3) wrench: textura zmizí
+        scene.overlay().showControls(top, Pointing.DOWN, 70)
+            .rightClick()
+            .withItem(wrench);
+        scene.idle(20);
+        scene.world().modifyEntity(diamondTile, e -> e.discard());
+        scene.overlay().showText(90)
+            .text("A wrench takes it off again and gives the block back. Breaking the block drops it too.")
+            .attachKeyFrame()
+            .placeNearTarget()
+            .pointAt(top);
+        scene.idle(100);
+
+        // 4) jiný blok: balík sena (nahoře konec)
+        scene.overlay().showControls(top, Pointing.DOWN, 60)
+            .rightClick()
+            .withItem(new ItemStack(Items.HAY_BLOCK));
+        scene.idle(20);
+        var hayTile = scene.world().createEntity(level -> overlayDisplay(level, overlayPos, "minecraft:hay_block", false));
+        scene.idle(60);
+
+        // 5) stejný blok znovu: přepne se strana (nahoře bok)
+        scene.overlay().showControls(top, Pointing.DOWN, 70)
+            .rightClick()
+            .withItem(new ItemStack(Items.HAY_BLOCK));
+        scene.idle(20);
+        scene.world().modifyEntity(hayTile, e -> e.discard());
+        scene.world().createEntity(level -> overlayDisplay(level, overlayPos, "minecraft:hay_block", true));
+        scene.overlay().showText(90)
+            .text("Right-clicking with the same block again switches which side of it is shown.")
+            .attachKeyFrame()
+            .placeNearTarget()
+            .pointAt(top);
+        scene.idle(100);
+
+        scene.overlay().showText(90)
+            .text("Only the top face can be camouflaged. Sneak while clicking to place blocks on top as usual.")
+            .attachKeyFrame()
+            .placeNearTarget()
+            .pointAt(top);
+        scene.idle(100);
     }
 }

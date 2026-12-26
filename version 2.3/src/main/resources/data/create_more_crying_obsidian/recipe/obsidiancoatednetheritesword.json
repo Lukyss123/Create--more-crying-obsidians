@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "create_more_crying_obsidian:obsidianubgrade"
+  },
+  "base": {
+    "item": "minecraft:netherite_sword"
+  },
+  "addition": {
+    "item": "create_more_crying_obsidian:obsidian_coated_netherite"
+  },
+  "result": {
+    "id": "create_more_crying_obsidian:obsidian_sword"
+  }
+}

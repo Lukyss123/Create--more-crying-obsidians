@@ -44,7 +44,7 @@ public class PonderPlugin implements net.createmod.ponder.api.registration.Ponde
             block("reinforced_magenta_crying_obsidian"),
             block("reinforced_pink_crying_obsidian"),
             block("reinforced_colorful_crying_obsidian"))
-                .addStoryBoard("ponder_reinforced_obsidians", ReinforcedObsidiansScenes::intro);
+            .addStoryBoard("ponder_reinforced_obsidians", ReinforcedObsidiansScenes::intro);
 
         helper.forComponents(
             block("reinforced_white_crying_obsidian"),
@@ -63,6 +63,28 @@ public class PonderPlugin implements net.createmod.ponder.api.registration.Ponde
             block("reinforced_magenta_crying_obsidian"),
             block("reinforced_pink_crying_obsidian"),
             block("reinforced_colorful_crying_obsidian"))
-                .addStoryBoard("ponder_reinforced_crying_obsidian", ReinforcedObsidiansScenes::crying);
+            .addStoryBoard("ponder_reinforced_crying_obsidian", ReinforcedObsidiansScenes::crying);
+
+        helper.forComponents(
+            block("reinforced_camouflage"),
+            block("reinforced_crying_obsidian"),
+            block("reinforced_white_crying_obsidian"),
+            block("reinforced_light_gray_crying_obsidian"),
+            block("reinforced_gray_crying_obsidian"),
+            block("reinforced_obsidian"),
+            block("reinforced_brown_crying_obsidian"),
+            block("reinforced_red_crying_obsidian"),
+            block("reinforced_orange_crying_obsidian"),
+            block("reinforced_yellow_crying_obsidian"),
+            block("reinforced_lime_crying_obsidian"),
+            block("reinforced_green_crying_obsidian"),
+            block("reinforced_cyan_crying_obsidian"),
+            block("reinforced_light_blue_crying_obsidian"),
+            block("reinforced_blue_crying_obsidian"),
+            block("reinforced_magenta_crying_obsidian"),
+            block("reinforced_pink_crying_obsidian"),
+            block("reinforced_colorful_crying_obsidian"),
+            block("reinforced_launcher"))
+            .addStoryBoard("ponder_reinforced_crying_obsidian", ReinforcedObsidiansScenes::camouflage);
     }
 }

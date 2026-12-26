@@ -1,0 +1,93 @@
+{
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+        "item": "minecraft:iron_sword"
+    		  },
+    "loops": 3,
+    "results": [
+        {
+            "id": "create_more_crying_obsidian:blaze_blade"
+        }
+   	       ],
+    "sequence": [
+{
+            "type": "create:deploying",
+            "ingredients": [
+                {
+                    "item": "create_more_crying_obsidian:unfinished_blaze_blade"
+                },
+                   {
+                    "item": "minecraft:blaze_rod"
+                   }
+                 	   ],
+            "results": [
+                   {
+                    "id": "create_more_crying_obsidian:unfinished_blaze_blade"
+                   }
+               	       ]
+        },
+{
+            "type": "create:deploying",
+            "ingredients": [
+                {
+                    "item": "create_more_crying_obsidian:unfinished_blaze_blade"
+                },
+                   {
+                    "item": "minecraft:blaze_powder"
+                   }
+                 	   ],
+            "results": [
+                   {
+                    "id": "create_more_crying_obsidian:unfinished_blaze_blade"
+                   }
+               	       ]
+        },
+{
+            "type": "create:deploying",
+            "ingredients": [
+                {
+                    "item": "create_more_crying_obsidian:unfinished_blaze_blade"
+                },
+                   {
+                    "item": "minecraft:blaze_powder"
+                   }
+                 	   ],
+            "results": [
+                   {
+                    "id": "create_more_crying_obsidian:unfinished_blaze_blade"
+                   }
+               	       ]
+        },
+
+        	{
+            "type": "create:pressing",
+            "ingredients": [
+                {
+                    "item": "create_more_crying_obsidian:unfinished_blaze_blade"
+                }
+                           ],
+            "results": [
+                {
+                    "id": "create_more_crying_obsidian:unfinished_blaze_blade"
+                }
+           	       ]
+        },
+{
+            "type": "create:pressing",
+            "ingredients": [
+                {
+                    "item": "create_more_crying_obsidian:unfinished_blaze_blade"
+                }
+                           ],
+            "results": [
+                {
+                    "id": "create_more_crying_obsidian:unfinished_blaze_blade"
+                }
+           	       ]
+        }
+    		],
+    "transitional_item": {
+	"id": "create_more_crying_obsidian:unfinished_blaze_blade"
+			 }
+
+}

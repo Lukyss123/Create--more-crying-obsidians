@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aca",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "tag": "minecraft:planks"
+    },
+    "b": {
+      "tag": "minecraft:wooden_slabs"
+    },
+    "c": {
+      "item": "create:cogwheel"
+    }
+  },
+  "result": {
+    "id": "create_more_crying_obsidian:colorful_obsidian_barel",
+    "count": 1
+  }
+}

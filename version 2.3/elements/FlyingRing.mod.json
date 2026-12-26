@@ -32,9 +32,7 @@
     "damageVsEntity": 4.0,
     "attackSpeed": 1.2,
     "specialInformation": {
-      "fixedValue": [
-        "Grants Light Weighted effect when in inventory"
-      ]
+      "fixedValue": []
     },
     "glowCondition": {
       "fixedValue": false

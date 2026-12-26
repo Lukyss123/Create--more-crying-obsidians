@@ -1,0 +1,23 @@
+{
+  "type": "create_more_crying_obsidian:wind_processing",
+  "ingredients": [
+    {
+      "item": "create:crushed_raw_copper"
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "id": "minecraft:copper_ingot"
+    },
+    {
+      "chance": 0.5,
+      "id": "minecraft:copper_ingot"
+    }
+  ],
+  "wind_type": "create:blasting",
+  "replaces": [
+    "create:blasting/copper_ingot_from_crushed"
+  ],
+  "processing_time": 150
+}

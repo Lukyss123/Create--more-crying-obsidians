@@ -1,0 +1,44 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "category": "misc",
+  "key": {
+    "D": {
+      "item": "minecraft:diamond_block"
+    },
+    "N": {
+      "item": "create_more_crying_obsidian:obsidian_coated_netherite_block"
+    },
+    "L": {
+      "item": "minecraft:lapis_block"
+    },
+    "G": {
+      "item": "minecraft:gold_block"
+    },
+    "C": {
+      "item": "create_more_crying_obsidian:flying_core"
+    },
+    "F": {
+      "item": "create_more_crying_obsidian:flying_essence"
+    },
+    "S": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "pattern": [
+    "NNNDDDNNN",
+    "NNGGGGGNN",
+    "NGSLFLSGN",
+    "DGLFFFLGD",
+    "DGFFCFFGD",
+    "DGLFFFLGD",
+    "NGSLFLSGN",
+    "NNGGGGGNN",
+    "NNNDDDNNN"
+  ],
+  "result": {
+    "count": 1,
+    "id": "create_more_crying_obsidian:flying_ring"
+  },
+  "show_notification": false
+}

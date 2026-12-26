@@ -14,6 +14,7 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.tags.BlockTags;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.server.level.ServerLevel;
@@ -62,8 +63,9 @@ public class ObsidianBootsBootsTickEvent2Procedure {
 			}
 			if (!entity.isInLava()) {
 				if ((world.getBlockState(BlockPos.containing(x, y + -1, z))).getBlock() == Blocks.LAVA
-						&& (getPropertyByName((world.getBlockState(BlockPos.containing(x, y + -1, z))), "level") instanceof IntegerProperty _getip19 ? (world.getBlockState(BlockPos.containing(x, y + -1, z))).getValue(_getip19) : -1) == 0) {
-					world.setBlock(BlockPos.containing(x, y + -1, z), CreateMoreCryingObsidianModBlocks.CRACKEDOBSIDIANSTAGE_1.get().defaultBlockState(), 3);
+						&& (getPropertyByName((world.getBlockState(BlockPos.containing(x, y + -1, z))), "level") instanceof IntegerProperty _getip19 ? (world.getBlockState(BlockPos.containing(x, y + -1, z))).getValue(_getip19) : -1) == 0
+						|| (world.getBlockState(BlockPos.containing(x, y - 1, z))).is(BlockTags.create(ResourceLocation.parse("create_more_crying_obsidian:boots_obsidian")))) {
+					world.setBlock(BlockPos.containing(x, y - 1, z), CreateMoreCryingObsidianModBlocks.CRACKEDOBSIDIANSTAGE_1.get().defaultBlockState(), 3);
 					entity.fallDistance = 0;
 					if (world instanceof Level _level) {
 						if (!_level.isClientSide()) {
@@ -82,7 +84,7 @@ public class ObsidianBootsBootsTickEvent2Procedure {
 						}
 					}
 				} else if ((world.getBlockState(BlockPos.containing(x, y + -1, z))).getBlock() == Blocks.LAVA
-						&& (getPropertyByName((world.getBlockState(BlockPos.containing(x, y + -1, z))), "level") instanceof IntegerProperty _getip30 ? (world.getBlockState(BlockPos.containing(x, y + -1, z))).getValue(_getip30) : -1) != 0) {
+						&& (getPropertyByName((world.getBlockState(BlockPos.containing(x, y + -1, z))), "level") instanceof IntegerProperty _getip32 ? (world.getBlockState(BlockPos.containing(x, y + -1, z))).getValue(_getip32) : -1) != 0) {
 					world.setBlock(BlockPos.containing(x, y + -1, z), CreateMoreCryingObsidianModBlocks.CRACKEDOBSIDIANSTAGE_1NOLAVA.get().defaultBlockState(), 3);
 					entity.fallDistance = 0;
 					if (world instanceof Level _level) {

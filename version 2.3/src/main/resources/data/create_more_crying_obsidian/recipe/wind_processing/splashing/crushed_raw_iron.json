@@ -1,0 +1,25 @@
+{
+  "type": "create_more_crying_obsidian:wind_processing",
+  "ingredients": [
+    {
+      "item": "create:crushed_raw_iron"
+    }
+  ],
+  "results": [
+    {
+      "count":10,
+      "id": "minecraft:iron_nugget"
+    },
+    {
+      "chance": 0.5,
+      "id": "minecraft:redstone"
+    },
+    {
+      "chance": 1,
+      "id": "minecraft:redstone"
+    }
+  ],
+"wind_type": "create:splashing",
+  "replaces": [ "create:splashing/crushed_raw_iron" ],
+  "processing_time": 150
+}

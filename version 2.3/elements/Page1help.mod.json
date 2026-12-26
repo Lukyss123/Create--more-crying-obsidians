@@ -15,7 +15,7 @@
         "data": {
           "name": "tooltip_reinforced_crying_obsidians",
           "text": {
-            "fixedValue": "Obsidian Coated Netherite Tools"
+            "fixedValue": "Obsidian Coated Netherite Tools | §4Might be outdated !!!"
           },
           "width": 36,
           "height": 36,
@@ -29,7 +29,7 @@
         "data": {
           "name": "tooltip_other",
           "text": {
-            "fixedValue": "Misc"
+            "fixedValue": "Misc | §4Might be outdated !!!"
           },
           "width": 36,
           "height": 36,

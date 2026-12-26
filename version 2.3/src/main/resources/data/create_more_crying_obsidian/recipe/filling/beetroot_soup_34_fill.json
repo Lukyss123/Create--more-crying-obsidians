@@ -1,0 +1,18 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "create_more_crying_obsidian:bucket_of_beetroot_soup_12"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 250,
+      "fluid": "create_more_crying_obsidian:beetroot_soup"
+    }
+  ],
+  "results": [
+    {
+      "id": "create_more_crying_obsidian:bucket_of_beetroot_soup_34"
+    }
+  ]
+}

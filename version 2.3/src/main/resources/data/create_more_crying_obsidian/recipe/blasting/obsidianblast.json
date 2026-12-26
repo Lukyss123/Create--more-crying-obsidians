@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 150,
+  "experience": 0.0,
+  "ingredient": {
+    "item": "create_more_crying_obsidian:crackobsidian"
+  },
+  "result": {
+    "id": "minecraft:obsidian"
+  }
+}

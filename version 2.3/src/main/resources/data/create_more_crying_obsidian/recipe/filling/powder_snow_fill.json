@@ -1,0 +1,18 @@
+{
+    "type":"create:filling",
+    "ingredients":[
+       {
+          "item":"minecraft:bucket"
+       },
+       {
+	"type": "fluid_stack",
+          "amount":1000,
+          "fluid":"create_more_crying_obsidian:powder_snow"
+       }
+    ],
+    "results":[
+       {
+          "id":"minecraft:powder_snow_bucket"
+       }
+    ]
+  }

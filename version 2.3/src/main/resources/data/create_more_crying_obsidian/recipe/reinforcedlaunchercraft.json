@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "create_more_crying_obsidian:compacted_colorful_obsidian_dust"
+    },
+    "b": {
+      "item": "minecraft:firework_rocket"
+    },
+    "c": {
+      "item": "minecraft:crying_obsidian"
+    }
+  },
+  "result": {
+    "id": "create_more_crying_obsidian:reinforced_launcher",
+    "count": 1
+  }
+}
